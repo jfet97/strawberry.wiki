@@ -179,7 +179,7 @@ Read me!
 <!-- This is a flexbox container -->
 <div class="sb-flex-reverse-row-wrap sb-nested-flex-column-wrap sb-nested-flex-reverse-wrap"> 
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
-    <div class="sb-flex-row-nowrap"><span>This div is a flexbox item and a flexbox container as well, with my own rules</span></div>
+    <div class="sb-flex-row-nowrap"><span>This div is a flexbox item and a flexbox container as well, with his own rules</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
 </div>
 ```
