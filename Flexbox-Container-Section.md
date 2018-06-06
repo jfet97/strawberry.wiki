@@ -221,8 +221,10 @@
 ```
 <br>
 
-# Add these classes to change items dimension
-## flex-grow:1 and flex-shrink:1
+#  flex rule
+## Add these classes to change items dimension
+<br>
+### flex-grow:1 and flex-shrink:1
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -303,7 +305,7 @@
 </div>
 ```
 <br><br>
-## flex-grow:0 and flex-shrink:1
+### flex-grow:0 and flex-shrink:1
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
