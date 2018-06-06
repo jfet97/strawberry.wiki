@@ -171,7 +171,7 @@ Read me!
 <br>
 
 
-What if you need a nested flexbox container different from others?<br>You can override general nested flexbox rules simply adding one of the main flexbox container classes to it.
+**What if you need a nested flexbox container different from others?** <br>You can override general nested flexbox rules simply adding one of the main flexbox container classes to it.
 
 
 **Example:**
