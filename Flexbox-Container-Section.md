@@ -1,5 +1,6 @@
-# Flexbox container
-## Use these classes to build a flexbox container faster
+# Use these classes to build a flexbox container faster
+
+## flex-direction rule and flex-wrap rule
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -47,7 +48,8 @@
 ```
 <br>
 
-## Add these classes to the flexbox container to change wrap direction and inline rules
+## wrap-reverse and flex-inline
+### Add these classes to the flexbox container to change wrap direction and inline rules
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -80,6 +82,7 @@
 ```
 <br>
 
+# justify-content rule
 ## Add these classes to the flexbox container to change the justify-content rule
  <table>
   <thead>
@@ -124,6 +127,7 @@
 ```
 <br>
 
+# align-items rule
 ## Add these classes to the flexbox container to change the align-items rule
  <table>
   <thead>
@@ -168,7 +172,57 @@
 ```
 <br>
 
+# align-content rule
 ## Add these classes to the flexbox container to change the align-content rule
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-ac-stretch</td>
+    <td><code>align-content: stretch;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-center</td>
+    <td><code>align-content: center;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-flex-start</td>
+    <td><code>align-content: flex-start;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-flex-end</td>
+    <td><code>align-content: flex-end;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-space-bn</td>
+    <td><code>align-content: space-between;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-space-ad</td>
+    <td><code>align-content: space-around</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-initial</td>
+    <td><code>align-content: initial;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-inherit</td>
+    <td><code>align-content: inherit;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-ac-center">
+    <div><div>
+</div>
+```
+<br>
+
+## Add these classes to change items dimension
+P.S. flex-grow:1 | flex-shrink:1
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
