@@ -1,9 +1,13 @@
 # Welcome to the strawberry wiki!
 
 Strawberry is a CSS non-framework based on flexbox to help designers and developers in their work.  
-
+<br><br>
 # Documentation
+Read me!
+<br><br>
 
+
+## Flexbox container
 ### Use these classes to build a flexbox container faster
  <table>
   <thead>
@@ -54,6 +58,64 @@ Strawberry is a CSS non-framework based on flexbox to help designers and develop
   </tr>
   <tr>
     <td>sb-flex-reverse-wrap</td>
+    <td><code>flex-wrap: wrap-reverse;</code></td>
+  </tr>
+</table>
+
+<br><br>
+## What about nested flexbox?
+
+
+### Add these classes to the flexbox container to automagically force flexbox items to become flexbox containers as well
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning for items</th></tr>
+  </thead>
+  <tr>
+    <td>sb-nested-flex-row-wrap</td>
+    <td><code>display: flex;</code><br><code>flex-flow: row wrap;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-flex-row-nowrap</td>
+    <td><code>display: flex;</code><br><code>flex-flow: row nowrap;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-flex-reverse-row-wrap</td>
+    <td><code>display: flex;</code><br><code>flex-flow: row-reverse wrap;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-flex-reverse-row-no-wrap</td>
+    <td><code>display: flex;</code><br><code>flex-flow: row-reverse nowrap;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-flex-column-wrap</td>
+    <td><code>display: flex;</code><br><code>flex-flow: column wrap;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-flex-column-nowrap</td>
+    <td><code>display: flex;</code><br><code>flex-flow: column nowrap;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-flex-reverse-column-wrap</td>
+    <td><code>display: flex;</code><br><code>flex-flow: column-reverse wrap;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-flex-reverse-column-no-wrap</td>
+    <td><code>display: flex;</code><br><code>flex-flow: column-reverse nowrap;</code></td>
+  </tr>
+</table>
+
+### Add these classes to the flexbox container to change wrap direction and inline rules for nested flexbox 
+<table>
+  <thead>
+        <tr><th>Class</th><th>Meaning for items</th></tr>
+  </thead>
+  <tr>
+    <td>sb-nested-flex-inline</td>
+    <td><code>display: inline-flex;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-flex-reverse-wrap</td>
     <td><code>flex-wrap: wrap-reverse;</code></td>
   </tr>
 </table> 
