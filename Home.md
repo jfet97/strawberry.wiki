@@ -47,6 +47,15 @@ Read me!
   </tr>
 </table>
 
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-no-wrap">
+</div>
+```
+<br>
+
 ### Add these classes to the flexbox container to change wrap direction and inline rules
  <table>
   <thead>
@@ -62,6 +71,23 @@ Read me!
   </tr>
 </table>
 
+**Examples:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-no-wrap sb-flex-inline">
+</div>
+```
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-wrap sb-flex-reverse-wrap">
+</div>
+```
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-wrap sb-flex-inline sb-flex-reverse-wrap">
+</div>
+```
+
 <br><br>
 ## What about nested flexbox?
 
@@ -69,7 +95,7 @@ Read me!
 ### Add these classes to the flexbox container to automagically force flexbox items to become flexbox containers as well
  <table>
   <thead>
-        <tr><th>Class</th><th>Meaning for items</th></tr>
+        <tr><th>Class</th><th>Meaning for all items</th></tr>
   </thead>
   <tr>
     <td>sb-nested-flex-row-wrap</td>
@@ -105,10 +131,22 @@ Read me!
   </tr>
 </table>
 
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-wrap sb-nested-flex-column-nowrap">
+    <div>I'm a flexbox item and a flexbox container as well</div>
+    <div>I'm a flexbox item and a flexbox container as well</div>
+    <div>I'm a flexbox item and a flexbox container as well</div>
+</div>
+```
+<br>
+
 ### Add these classes to the flexbox container to change wrap direction and inline rules for nested flexbox 
 <table>
   <thead>
-        <tr><th>Class</th><th>Meaning for items</th></tr>
+        <tr><th>Class</th><th>Meaning for all items</th></tr>
   </thead>
   <tr>
     <td>sb-nested-flex-inline</td>
@@ -118,4 +156,28 @@ Read me!
     <td>sb-nested-flex-reverse-wrap</td>
     <td><code>flex-wrap: wrap-reverse;</code></td>
   </tr>
-</table> 
+</table>
+
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-wrap sb-nested-flex-column-wrap sb-nested-flex-reverse-wrap"> 
+    <div>I'm a flexbox item and a flexbox container as well</div>
+    <div>I'm a flexbox item and a flexbox container as well</div>
+    <div>I'm a flexbox item and a flexbox container as well</div>
+</div>
+
+
+What if you need a nested flexbox container different from others?<br>You can override general nested flexbox rules simply adding one of the main flexbox container classes to it.
+
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-wrap sb-nested-flex-column-wrap sb-nested-flex-reverse-wrap"> 
+    <div>I'm a flexbox item and a flexbox container as well</div>
+    <div class="sb-flex-column-nowrap">I'm a flexbox item and a flexbox container as well, with my own rules</div>
+    <div>I'm a flexbox item and a flexbox container as well</div>
+</div>
+```
