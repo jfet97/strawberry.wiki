@@ -27,7 +27,7 @@
 </div>
 ```
 <br><br>
-# order rule
+# align-self rule
 ## Add this classes to an item to change align-self rule
 
 
