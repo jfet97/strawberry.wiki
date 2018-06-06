@@ -139,7 +139,7 @@
   </tr>
   <tr>
     <td>sb-ai-flex-start</td>
-    <td><code>jalign-items: flex-start;</code></td>
+    <td><code>align-items: flex-start;</code></td>
   </tr>
   <tr>
     <td>sb-ai-flex-end</td>
@@ -163,6 +163,54 @@
 ```html
 <!-- This is a flexbox container -->
 <div class="sb-flex-reverse-row-nowrap sb-ai-center">
+    <div><div>
+</div>
+```
+<br>
+
+## Add these classes to the flexbox container to change the align-content rule
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-ac-stretch</td>
+    <td><code>align-content: stretch;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-center</td>
+    <td><code>align-content: center;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-flex-start</td>
+    <td><code>align-content: flex-start;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-flex-end</td>
+    <td><code>align-content: flex-end;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-space-bn</td>
+    <td><code>align-content: space-between;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-space-ad</td>
+    <td><code>align-content: space-around</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-initial</td>
+    <td><code>align-content: initial;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-inherit</td>
+    <td><code>align-content: inherit;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-ac-center">
     <div><div>
 </div>
 ```
