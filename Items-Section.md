@@ -164,3 +164,130 @@
 </div>
 ```
 <br><br>
+
+
+# flex-grow rule
+## Add these classes to change the flex-grow rule of an item
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-flex-grow-0</td>
+    <td><code>flex-grow: 0;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-1</td>
+    <td><code>flex-grow: 1;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-2</td>
+    <td><code>flex-grow: 2;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-3</td>
+    <td><code>flex-grow: 3;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-4</td>
+    <td><code>flex-grow: 4;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-5</td>
+    <td><code>flex-grow: 5;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-6</td>
+    <td><code>flex-grow: 6;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-7</td>
+    <td><code>flex-grow: 7;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-8</td>
+    <td><code>flex-grow: 8;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-9</td>
+    <td><code>flex-grow: 9;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-grow-10</td>
+    <td><code>flex-grow: 10;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-each-item-is-a-sixth-percent-no-grow">
+    <div>item<div>
+    <div class="sb-flex-grow-6">item<div>
+    <div>item<div>
+</div>
+```
+<br><br>
+
+
+# flex-shrink rule
+## Add these classes to change the flex-shrink rule of an item
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-flex-shrink-0</td>
+    <td><code>flex-shrink: 0;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-1</td>
+    <td><code>flex-shrink: 1;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-2</td>
+    <td><code>flex-shrink: 2;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-3</td>
+    <td><code>flex-shrink: 3;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-4</td>
+    <td><code>flex-shrink: 4;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-5</td>
+    <td><code>flex-shrink: 5;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-6</td>
+    <td><code>flex-shrink: 6;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-7</td>
+    <td><code>flex-shrink: 7;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-8</td>
+    <td><code>flex-shrink: 8;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-9</td>
+    <td><code>flex-shrink: 9;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-shrink-10</td>
+    <td><code>flex-shrinkw: 10;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-each-item-is-a-sixth-percent">
+    <div>item<div>
+    <div class="sb-flex-shrink-3">item<div>
+    <div>item<div>
+</div>
+```
