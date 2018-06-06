@@ -365,7 +365,7 @@
     <td><code>flex: 0 1 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>ssb-each-item-is-an-eighth-percent-no-grow</td>
+    <td>sb-each-item-is-an-eighth-percent-no-grow</td>
     <td><code>flex: 0 1 12.50%;</code></td>
   </tr>
   <tr>
