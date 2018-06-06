@@ -4,7 +4,7 @@ Strawberry is a CSS non-framework based on flexbox to help designers and develop
 
 Why use strawberry? 
 
-• It's light: < than 10kbytes
+• It's light: < than 10kbytes<br>
 • It's powerful: make any layout in few lines of codes
    
  
