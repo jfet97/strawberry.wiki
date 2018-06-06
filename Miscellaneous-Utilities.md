@@ -1,5 +1,5 @@
-# MISC Utility
-## Some useful utility to speed up your work!
+# MISC Utilities
+## Some useful utilities to speed up your work!
 <br>
 
 ### Horizontal and Vertical Alignment Utility
