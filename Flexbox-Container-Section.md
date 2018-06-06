@@ -94,30 +94,75 @@
     <td><code>justify-content: flex-end;</code></td>
   </tr>
   <tr>
-    <td>sb-jc-flex-center</td>
+    <td>sb-jc-center</td>
     <td><code>justify-content: center;</code></td>
   </tr>
   <tr>
-    <td>sb-jc-flex-space-bn</td>
+    <td>sb-jc-space-bn</td>
     <td><code>justify-content: space-between;</code></td>
   </tr>
   <tr>
-    <td>sb-jc-flex-space-ad</td>
+    <td>sb-jc-space-ad</td>
     <td><code>justify-content: space-around;</code></td>
   </tr>
   <tr>
-    <td>sb-jc-flex-initial</td>
+    <td>sb-jc-initial</td>
     <td><code>justify-content: initial;</code></td>
   </tr>
   <tr>
-    <td>sb-jc-flex-inherit</td>
+    <td>sb-jc-inherit</td>
     <td><code>justify-content: flex-inherit;</code></td>
   </tr>
 </table>
 
-**Examples:**
+**Example:**
 ```html
 <!-- This is a flexbox container -->
 <div class="sb-flex-reverse-row-nowrap sb-jc-flex-space-ad">
+    <div><div>
+</div>
+```
+<br>
+
+## Add these classes to the flexbox container to change the align-items rule
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-ai-stretch</td>
+    <td><code>align-items: stretch;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-center</td>
+    <td><code>align-items: center;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-flex-start</td>
+    <td><code>jalign-items: flex-start;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-flex-end</td>
+    <td><code>align-items: flex-end;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-baseline</td>
+    <td><code>align-items: baseline;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-initial</td>
+    <td><code>align-items: initial;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-inherit</td>
+    <td><code>align-items: inherit;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-ai-center">
+    <div><div>
 </div>
 ```
