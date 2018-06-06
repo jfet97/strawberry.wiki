@@ -1,7 +1,7 @@
 # What about nested flexbox?
 
 
-## Add these classes to the main flexbox container to automagically force flexbox items to become flexbox containers as well
+## Add these classes to the flexbox container to automagically force flexbox items to become flexbox containers as well
 P.S. It works only for \<a>, \<div>, \<li> and \<ul> items.
 
 <br>
@@ -55,7 +55,7 @@ P.S. It works only for \<a>, \<div>, \<li> and \<ul> items.
 ```
 <br>
 
-### Add these classes to the flexbox container to change wrap direction and inline rules for nested flexbox 
+## Add these classes to the flexbox container to change wrap direction and inline rules for nested flexbox 
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning for all items</th></tr>
