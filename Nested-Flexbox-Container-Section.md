@@ -152,31 +152,31 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-ai-stretch</td>
+    <td>sb-nested-ai-stretch</td>
     <td><code>align-items: stretch;</code></td>
   </tr>
   <tr>
-    <td>sb-ai-center</td>
+    <td>sb-nested-ai-center</td>
     <td><code>align-items: center;</code></td>
   </tr>
   <tr>
-    <td>sb-ai-flex-start</td>
+    <td>sb-nested-ai-flex-start</td>
     <td><code>align-items: flex-start;</code></td>
   </tr>
   <tr>
-    <td>sb-ai-flex-end</td>
+    <td>sb-nested-ai-flex-end</td>
     <td><code>align-items: flex-end;</code></td>
   </tr>
   <tr>
-    <td>sb-ai-baseline</td>
+    <td>sb-nested-ai-baseline</td>
     <td><code>align-items: baseline;</code></td>
   </tr>
   <tr>
-    <td>sb-ai-initial</td>
+    <td>sb-nested-ai-initial</td>
     <td><code>align-items: initial;</code></td>
   </tr>
   <tr>
-    <td>sb-ai-inherit</td>
+    <td>sb-nested-ai-inherit</td>
     <td><code>align-items: inherit;</code></td>
   </tr>
 </table>
@@ -184,48 +184,49 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-nowrap sb-ai-center">
+<div class="sb-flex-reverse-row-nowrap sb-nested-flex-row-nowrap sb-nested-ai-center">
     <div><div>
 </div>
 ```
 <br>
 
 # align-content rule
-## Add these classes to the flexbox container to change the align-content rule
+## Add these classes to the flexbox container to change the align-content rule for nested flexbox containers
+### It works only for \<a>, \<div>, \<li> and \<ul> items.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-ac-stretch</td>
+    <td>sb-nested-ac-stretch</td>
     <td><code>align-content: stretch;</code></td>
   </tr>
   <tr>
-    <td>sb-ac-center</td>
+    <td>sb-nested-ac-center</td>
     <td><code>align-content: center;</code></td>
   </tr>
   <tr>
-    <td>sb-ac-flex-start</td>
+    <td>sb-nested-ac-flex-start</td>
     <td><code>align-content: flex-start;</code></td>
   </tr>
   <tr>
-    <td>sb-ac-flex-end</td>
+    <td>sb-nested-ac-flex-end</td>
     <td><code>align-content: flex-end;</code></td>
   </tr>
   <tr>
-    <td>sb-ac-space-bn</td>
+    <td>sb-nested-ac-space-bn</td>
     <td><code>align-content: space-between;</code></td>
   </tr>
   <tr>
-    <td>sb-ac-space-ad</td>
+    <td>sb-nested-ac-space-ad</td>
     <td><code>align-content: space-around</code></td>
   </tr>
   <tr>
-    <td>sb-ac-initial</td>
+    <td>sb-nested-ac-initial</td>
     <td><code>align-content: initial;</code></td>
   </tr>
   <tr>
-    <td>sb-ac-inherit</td>
+    <td>sb-nested-ac-inherit</td>
     <td><code>align-content: inherit;</code></td>
   </tr>
 </table>
@@ -233,7 +234,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-nowrap sb-ac-center">
+<div class="sb-flex-reverse-row-nowrap sb-nested-flex-row-nowrap sb-nested-ac-space-bn">
     <div><div>
 </div>
 ```
