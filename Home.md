@@ -93,6 +93,7 @@ Read me!
 
 
 ### Add these classes to the flexbox container to automagically force flexbox items to become flexbox containers as well
+P.S. It works only for <a>, <div>, <li> and <ul> items.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning for all items</th></tr>
