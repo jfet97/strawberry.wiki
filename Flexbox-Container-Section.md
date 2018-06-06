@@ -305,6 +305,7 @@
 </div>
 ```
 <br><br>
+
 ### flex-grow:0 and flex-shrink:1
  <table>
   <thead>
