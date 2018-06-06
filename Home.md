@@ -136,9 +136,9 @@ Read me!
 ```html
 <!-- This is a flexbox container -->
 <div class="sb-flex-reverse-row-wrap sb-nested-flex-column-nowrap">
-    <div>I'm a flexbox item and a flexbox container as well</div>
-    <div>I'm a flexbox item and a flexbox container as well</div>
-    <div>I'm a flexbox item and a flexbox container as well</div>
+    <div><span>I'm a flexbox item and a flexbox container as well</span></div>
+    <div><span>I'm a flexbox item and a flexbox container as well</span></div>
+    <div><span>I'm a flexbox item and a flexbox container as well</span></div>
 </div>
 ```
 <br>
@@ -163,9 +163,9 @@ Read me!
 ```html
 <!-- This is a flexbox container -->
 <div class="sb-flex-reverse-row-wrap sb-nested-flex-column-wrap sb-nested-flex-reverse-wrap"> 
-    <div>I'm a flexbox item and a flexbox container as well</div>
-    <div>I'm a flexbox item and a flexbox container as well</div>
-    <div>I'm a flexbox item and a flexbox container as well</div>
+    <div><span>I'm a flexbox item and a flexbox container as well</span></div>
+    <div><span>I'm a flexbox item and a flexbox container as well</span></div>
+    <div><span>I'm a flexbox item and a flexbox container as well</span></div>
 </div>
 ```
 <br>
