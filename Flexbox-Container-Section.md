@@ -42,7 +42,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-no-wrap">
+<div class="sb-flex-reverse-row-nowrap">
 </div>
 ```
 <br>
@@ -65,7 +65,7 @@
 **Examples:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-no-wrap sb-flex-inline">
+<div class="sb-flex-reverse-row-nowrap sb-flex-inline">
 </div>
 ```
 ```html
