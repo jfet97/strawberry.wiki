@@ -1,0 +1,1 @@
+<div style="height: 100vh; color:red;">Welcome too the strawberry wiki!</div>
