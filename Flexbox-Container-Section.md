@@ -223,7 +223,8 @@
 
 #  flex rule
 ## Add these classes to change items dimension
-<br>
+<br><br>
+
 ### flex-grow:1 and flex-shrink:1
  <table>
   <thead>
