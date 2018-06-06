@@ -1,6 +1,6 @@
 # Use these classes to build a flexbox container faster
-
-## flex-direction rule and flex-wrap rule
+<br><br>
+# flex-direction rule and flex-wrap rule
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -48,8 +48,8 @@
 ```
 <br>
 
-## wrap-reverse and flex-inline
-### Add these classes to the flexbox container to change wrap direction and inline rules
+# wrap-reverse and flex-inline
+## Add these classes to the flexbox container to change wrap direction and inline rules
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
