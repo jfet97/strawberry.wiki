@@ -1,8 +1,7 @@
 # Utility
-## Some useful utility to speed up your work!
-<br>
+## Use this classes to change display order
 
-### Order Utility
+
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -23,7 +22,7 @@
 <!-- This is a flexbox container -->
 <div class="sb-flex-row-wrap">
     <div class="sb-last-item">I'll be the last item</div>
-    <div>class="sb-first-item">I'll be the first item</div>
+    <div class="sb-first-item">I'll be the first item</div>
     <div></div>
 </div>
 ```
