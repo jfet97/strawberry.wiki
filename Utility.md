@@ -9,7 +9,7 @@
   </thead>
   <tr>
     <td>sb-all-is-centered</td>
-    <td><code>justify-content: center; align-items: center; align-self: center;</code></td>
+    <td><code>justify-content: center;<br>align-items: center;<br>align-self: center;</code></td>
   </tr>
 </table>
    
