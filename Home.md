@@ -168,6 +168,7 @@ Read me!
     <div>I'm a flexbox item and a flexbox container as well</div>
 </div>
 ```
+<br>
 
 
 What if you need a nested flexbox container different from others?<br>You can override general nested flexbox rules simply adding one of the main flexbox container classes to it.
