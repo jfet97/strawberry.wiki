@@ -55,7 +55,8 @@
 
 
 # wrap-reverse and flex-inline
-## Add these classes to the flexbox container to change wrap direction and inline rules for nested flexbox 
+## Add these classes to the flexbox container to change wrap direction and inline rules for nested flexbox containers
+### It works only for \<a>, \<div>, \<li> and \<ul> items.
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning for all items</th></tr>
@@ -93,5 +94,310 @@
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
     <div class="sb-flex-row-nowrap"><span>This div is a flexbox item and a flexbox container as well, with his own rules</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
+</div>
+```
+<br>
+
+# justify-content rule
+## Add these classes to the flexbox container to change the justify-content rule for nested flexbox containers
+### It works only for \<a>, \<div>, \<li> and \<ul> items.
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-nested-jc-flex-start</td>
+    <td><code>justify-content: flex-start;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-jc-flex-end</td>
+    <td><code>justify-content: flex-end;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-jc-center</td>
+    <td><code>justify-content: center;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-jc-space-bn</td>
+    <td><code>justify-content: space-between;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-jc-space-ad</td>
+    <td><code>justify-content: space-around;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-jc-initial</td>
+    <td><code>justify-content: initial;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nested-jc-inherit</td>
+    <td><code>justify-content: flex-inherit;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-nested-flex-row-nowrap sb-nested-jc-space-ad">
+    <div><div>
+</div>
+```
+<br>
+
+# align-items rule
+## Add these classes to the flexbox container to change the align-items rule for nested flexbox containers
+### It works only for \<a>, \<div>, \<li> and \<ul> items.
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-ai-stretch</td>
+    <td><code>align-items: stretch;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-center</td>
+    <td><code>align-items: center;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-flex-start</td>
+    <td><code>align-items: flex-start;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-flex-end</td>
+    <td><code>align-items: flex-end;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-baseline</td>
+    <td><code>align-items: baseline;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-initial</td>
+    <td><code>align-items: initial;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ai-inherit</td>
+    <td><code>align-items: inherit;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-ai-center">
+    <div><div>
+</div>
+```
+<br>
+
+# align-content rule
+## Add these classes to the flexbox container to change the align-content rule
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-ac-stretch</td>
+    <td><code>align-content: stretch;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-center</td>
+    <td><code>align-content: center;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-flex-start</td>
+    <td><code>align-content: flex-start;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-flex-end</td>
+    <td><code>align-content: flex-end;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-space-bn</td>
+    <td><code>align-content: space-between;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-space-ad</td>
+    <td><code>align-content: space-around</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-initial</td>
+    <td><code>align-content: initial;</code></td>
+  </tr>
+  <tr>
+    <td>sb-ac-inherit</td>
+    <td><code>align-content: inherit;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-ac-center">
+    <div><div>
+</div>
+```
+<br>
+
+# Add these classes to change items dimension
+## flex-grow:1 and flex-shrink:1
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-each-item-is-100-percent<br>sb-each-item-is-a-hundred-percent</td>
+    <td><code>flex: 1 1 100%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-90-percent</td>
+    <td><code>flex: 1 1 90%</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-80-percent</td>
+    <td><code>flex: 1 1 80%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-70-percent</td>
+    <td><code>flex: 1 1 70%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-60-percent</td>
+    <td><code>flex: 1 1 60%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-50-percent<br>sb-each-item-a-half-percent</td>
+    <td><code>flex: 1 1 50%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-40-percent</td>
+    <td><code>flex: 1 1 40%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-one-third-percent</td>
+    <td><code>flex: 1 1 33.3333%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-30-percent</td>
+    <td><code>flex: 1 1 30%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-25-percent<br>sb-each-item-is-a-quarter-percent</td>
+    <td><code>flex: 1 1 25%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-20-percent<br>sb-each-item-is-a-fifth-percent</td>
+    <td><code>flex: 1 1 20%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-sixth-percent</td>
+    <td><code>flex: 1 1 16.6666%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-seventh-percent</td>
+    <td><code>flex: 1 1 14.2857%;</code></td>
+  </tr>
+  <tr>
+    <td>ssb-each-item-is-an-eighth-percent</td>
+    <td><code>flex: 1 1 12.50%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-ninth-percent</td>
+    <td><code>flex: 1 1 11.11%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-10-percent<br>sb-each-item-is-a-tenth-percent</td>
+    <td><code>flex: 1 1 10%;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-each-item-is-a-sixth-percent">
+    <div>item<div>
+    <div>item<div>
+    <div>item<div>
+</div>
+```
+<br><br>
+## flex-grow:0 and flex-shrink:1
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-each-item-is-100-percent-no-grow<br>sb-each-item-is-a-hundred-percent-no-grow</td>
+    <td><code>flex: 0 1 100%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-90-percent-no-grow</td>
+    <td><code>flex: 0 1 90%</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-80-percent-no-grow</td>
+    <td><code>flex: 0 1 80%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-70-percent-no-grow</td>
+    <td><code>flex: 0 1 70%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-60-percent-no-grow</td>
+    <td><code>flex: 0 1 60%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-50-percent-no-grow<br>sb-each-item-a-half-percent-no-grow</td>
+    <td><code>flex: 0 1 50%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-40-percent-no-grow</td>
+    <td><code>flex: 0 1 40%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-one-third-percent-no-grow</td>
+    <td><code>flex: 0 1 33.3333%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-30-percent-no-grow</td>
+    <td><code>flex: 0 1 30%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-25-percent-no-grow<br>sb-each-item-is-a-quarter-percent-no-grow</td>
+    <td><code>flex: 0 1 25%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-20-percent-no-grow<br>sb-each-item-is-a-fifth-percent-no-grow</td>
+    <td><code>flex: 0 1 20%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-sixth-percent-no-grow</td>
+    <td><code>flex: 0 1 16.6666%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-seventh-percent-no-grow</td>
+    <td><code>flex: 0 1 14.2857%;</code></td>
+  </tr>
+  <tr>
+    <td>ssb-each-item-is-an-eighth-percent-no-grow</td>
+    <td><code>flex: 0 1 12.50%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-ninth-percent-no-grow</td>
+    <td><code>flex: 0 1 11.11%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-10-percent-no-grow<br>sb-each-item-is-a-tenth-percent-no-grow</td>
+    <td><code>flex: 0 1 10%;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-each-item-is-a-sixth-percent-no-grow">
+    <div>item<div>
+    <div>item<div>
+    <div>item<div>
 </div>
 ```
