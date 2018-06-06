@@ -78,3 +78,46 @@
 <div class="sb-flex-reverse-row-wrap sb-flex-inline sb-flex-reverse-wrap">
 </div>
 ```
+<br>
+
+## Add these classes to the flexbox container to change the justify-content rule
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-jc-flex-start</td>
+    <td><code>justify-content: flex-start;</code></td>
+  </tr>
+  <tr>
+    <td>sb-jc-flex-end</td>
+    <td><code>justify-content: flex-end;</code></td>
+  </tr>
+  <tr>
+    <td>sb-jc-flex-center</td>
+    <td><code>justify-content: center;</code></td>
+  </tr>
+  <tr>
+    <td>sb-jc-flex-space-bn</td>
+    <td><code>justify-content: space-between;</code></td>
+  </tr>
+  <tr>
+    <td>sb-jc-flex-space-ad</td>
+    <td><code>justify-content: space-around;</code></td>
+  </tr>
+  <tr>
+    <td>sb-jc-flex-initial</td>
+    <td><code>justify-content: initial;</code></td>
+  </tr>
+  <tr>
+    <td>sb-jc-flex-inherit</td>
+    <td><code>justify-content: flex-inherit;</code></td>
+  </tr>
+</table>
+
+**Examples:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-jc-flex-space-ad">
+</div>
+```
