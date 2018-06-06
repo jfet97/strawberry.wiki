@@ -1,11 +1,9 @@
 # What about nested flexbox?
-
-
+<br><br>
+# flex-direction rule and flex-wrap rule
 ## Add these classes to the flexbox container to automagically force flexbox items to become flexbox containers as well
-P.S. It works only for \<a>, \<div>, \<li> and \<ul> items.
-
-<br>
- <table>
+### It works only for \<a>, \<div>, \<li> and \<ul> items.
+<table>
   <thead>
         <tr><th>Class</th><th>Meaning for all items</th></tr>
   </thead>
@@ -55,6 +53,8 @@ P.S. It works only for \<a>, \<div>, \<li> and \<ul> items.
 ```
 <br>
 
+
+# wrap-reverse and flex-inline
 ## Add these classes to the flexbox container to change wrap direction and inline rules for nested flexbox 
 <table>
   <thead>
