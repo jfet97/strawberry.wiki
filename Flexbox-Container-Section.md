@@ -47,7 +47,7 @@
 ```
 <br>
 
-### Add these classes to the flexbox container to change wrap direction and inline rules
+## Add these classes to the flexbox container to change wrap direction and inline rules
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
