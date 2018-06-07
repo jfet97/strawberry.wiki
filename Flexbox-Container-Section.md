@@ -34,7 +34,7 @@
     <td><code>display: flex;</code><br><code>flex-flow: column-reverse wrap;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-reverse-column-no-wrap</td>
+    <td>sb-flex-reverse-column-nowrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: column-reverse nowrap;</code></td>
   </tr>
 </table>
