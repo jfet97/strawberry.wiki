@@ -1,6 +1,7 @@
 # Use these classes to build a flexbox container faster
 <br><br>
 # flex-direction rule and flex-wrap rule
+### It works only for \<a>, \<div>, \<li> and \<ul> elements.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -50,6 +51,7 @@
 
 # wrap-reverse and flex-inline
 ## Add these classes to the flexbox container to change wrap direction and inline rules
+### It works only for \<a>, \<div>, \<li> and \<ul> elements.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -84,6 +86,7 @@
 
 # justify-content rule
 ## Add these classes to the flexbox container to change the justify-content rule
+### It works only for \<a>, \<div>, \<li> and \<ul> elements.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -129,6 +132,7 @@
 
 # align-items rule
 ## Add these classes to the flexbox container to change the align-items rule
+### It works only for \<a>, \<div>, \<li> and \<ul> elements.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -174,6 +178,7 @@
 
 # align-content rule
 ## Add these classes to the flexbox container to change the align-content rule
+### It works only for \<a>, \<div>, \<li> and \<ul> elements.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
