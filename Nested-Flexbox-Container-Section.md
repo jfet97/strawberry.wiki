@@ -20,7 +20,7 @@
     <td><code>display: flex;</code><br><code>flex-flow: row-reverse wrap;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-reverse-row-no-wrap</td>
+    <td>sb-nested-flex-reverse-row-nowrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: row-reverse nowrap;</code></td>
   </tr>
   <tr>
@@ -36,7 +36,7 @@
     <td><code>display: flex;</code><br><code>flex-flow: column-reverse wrap;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-reverse-column-no-wrap</td>
+    <td>sb-nested-flex-reverse-column-nowrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: column-reverse nowrap;</code></td>
   </tr>
 </table>
