@@ -18,7 +18,7 @@
     <td><code>display: flex;</code><br><code>flex-flow: row-reverse wrap;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-reverse-row-no-wrap</td>
+    <td>sb-flex-reverse-row-nowrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: row-reverse nowrap;</code></td>
   </tr>
   <tr>
