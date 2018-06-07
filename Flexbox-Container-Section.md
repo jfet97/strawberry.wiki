@@ -251,7 +251,7 @@
     <td><code>flex: 1 1 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-50-percent<br>sb-each-item-a-half-percent</td>
+    <td>sb-each-item-is-50-percent<br>sb-each-item-a-half</td>
     <td><code>flex: 1 1 50%;</code></td>
   </tr>
   <tr>
@@ -259,7 +259,7 @@
     <td><code>flex: 1 1 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-one-third-percent</td>
+    <td>sb-each-item-is-one-third</td>
     <td><code>flex: 1 1 33.3333%;</code></td>
   </tr>
   <tr>
@@ -267,31 +267,31 @@
     <td><code>flex: 1 1 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-25-percent<br>sb-each-item-is-a-quarter-percent</td>
+    <td>sb-each-item-is-25-percent<br>sb-each-item-is-a-quarter</td>
     <td><code>flex: 1 1 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-20-percent<br>sb-each-item-is-a-fifth-percent</td>
+    <td>sb-each-item-is-20-percent<br>sb-each-item-is-a-fifth</td>
     <td><code>flex: 1 1 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-a-sixth-percent</td>
+    <td>sb-each-item-is-a-sixth</td>
     <td><code>flex: 1 1 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-a-seventh-percent</td>
+    <td>sb-each-item-is-a-seventh</td>
     <td><code>flex: 1 1 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>ssb-each-item-is-an-eighth-percent</td>
+    <td>ssb-each-item-is-an-eighth</td>
     <td><code>flex: 1 1 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-a-ninth-percent</td>
+    <td>sb-each-item-is-a-ninth</td>
     <td><code>flex: 1 1 11.11%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-10-percent<br>sb-each-item-is-a-tenth-percent</td>
+    <td>sb-each-item-is-10-percent<br>sb-each-item-is-a-tenth</td>
     <td><code>flex: 1 1 10%;</code></td>
   </tr>
 </table>
@@ -333,7 +333,7 @@
     <td><code>flex: 0 1 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-50-percent-no-grow<br>sb-each-item-a-half-percent-no-grow</td>
+    <td>sb-each-item-is-50-percent-no-grow<br>sb-each-item-a-half-no-grow</td>
     <td><code>flex: 0 1 50%;</code></td>
   </tr>
   <tr>
@@ -341,7 +341,7 @@
     <td><code>flex: 0 1 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-one-third-percent-no-grow</td>
+    <td>sb-each-item-is-one-third-no-grow</td>
     <td><code>flex: 0 1 33.3333%;</code></td>
   </tr>
   <tr>
@@ -349,31 +349,31 @@
     <td><code>flex: 0 1 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-25-percent-no-grow<br>sb-each-item-is-a-quarter-percent-no-grow</td>
+    <td>sb-each-item-is-25-percent-no-grow<br>sb-each-item-is-a-quarter-no-grow</td>
     <td><code>flex: 0 1 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-20-percent-no-grow<br>sb-each-item-is-a-fifth-percent-no-grow</td>
+    <td>sb-each-item-is-20-percent-no-grow<br>sb-each-item-is-a-fifth-no-grow</td>
     <td><code>flex: 0 1 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-a-sixth-percent-no-grow</td>
+    <td>sb-each-item-is-a-sixth-no-grow</td>
     <td><code>flex: 0 1 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-a-seventh-percent-no-grow</td>
+    <td>sb-each-item-is-a-seventh-no-grow</td>
     <td><code>flex: 0 1 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-an-eighth-percent-no-grow</td>
+    <td>sb-each-item-is-an-eighth-no-grow</td>
     <td><code>flex: 0 1 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-a-ninth-percent-no-grow</td>
+    <td>sb-each-item-is-a-ninth-no-grow</td>
     <td><code>flex: 0 1 11.11%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-10-percent-no-grow<br>sb-each-item-is-a-tenth-percent-no-grow</td>
+    <td>sb-each-item-is-10-percent-no-grow<br>sb-each-item-is-a-tenth-no-grow</td>
     <td><code>flex: 0 1 10%;</code></td>
   </tr>
 </table>
