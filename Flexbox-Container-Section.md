@@ -392,3 +392,167 @@
     <div>item<div>
 </div>
 ```
+<br><br>
+
+### flex-grow:1 and flex-shrink:0
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-each-item-is-100-percent-no-shrink<br>sb-each-item-is-a-hundred-percent-no-shrink</td>
+    <td><code>flex: 1 0 100%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-90-percent-no-shrink</td>
+    <td><code>flex: 1 0 90%</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-80-percent-no-shrink</td>
+    <td><code>flex: 1 0 80%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-70-percent-no-shrink</td>
+    <td><code>flex: 1 0 70%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-60-percent-no-shrink</td>
+    <td><code>flex: 1 0 60%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-50-percent-no-shrink<br>sb-each-item-a-half-no-shrink</td>
+    <td><code>flex: 1 0 50%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-40-percent-no-shrink</td>
+    <td><code>flex: 1 0 40%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-one-third-no-shrink</td>
+    <td><code>flex: 1 0 33.3333%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-30-percent-no-shrink</td>
+    <td><code>flex: 1 0 30%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-25-percent-no-shrink<br>sb-each-item-is-a-quarter-no-shrink</td>
+    <td><code>flex: 1 0 25%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-20-percent-no-shrink<br>sb-each-item-is-a-fifth-no-shrink</td>
+    <td><code>flex: 1 0 20%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-sixth-no-shrink</td>
+    <td><code>flex: 1 0 16.6666%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-seventh-no-shrink</td>
+    <td><code>flex: 1 0 14.2857%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-an-eighth-no-shrink</td>
+    <td><code>flex: 1 0 12.50%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-ninth-no-shrink</td>
+    <td><code>flex: 1 0 11.11%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-10-percent-no-shrink<br>sb-each-item-is-a-tenth-no-shrink</td>
+    <td><code>flex: 1 0 10%;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-each-item-is-a-sixth-percent-no-grow">
+    <div>item<div>
+    <div>item<div>
+    <div>item<div>
+</div>
+```
+<br><br>
+
+### flex-grow:0 and flex-shrink:1
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-each-item-is-100-percent-no-grow<br>sb-each-item-is-a-hundred-percent-no-grow</td>
+    <td><code>flex: 0 1 100%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-90-percent-no-grow</td>
+    <td><code>flex: 0 1 90%</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-80-percent-no-grow</td>
+    <td><code>flex: 0 1 80%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-70-percent-no-grow</td>
+    <td><code>flex: 0 1 70%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-60-percent-no-grow</td>
+    <td><code>flex: 0 1 60%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-50-percent-no-grow<br>sb-each-item-a-half-no-grow</td>
+    <td><code>flex: 0 1 50%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-40-percent-no-grow</td>
+    <td><code>flex: 0 1 40%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-one-third-no-grow</td>
+    <td><code>flex: 0 1 33.3333%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-30-percent-no-grow</td>
+    <td><code>flex: 0 1 30%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-25-percent-no-grow<br>sb-each-item-is-a-quarter-no-grow</td>
+    <td><code>flex: 0 1 25%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-20-percent-no-grow<br>sb-each-item-is-a-fifth-no-grow</td>
+    <td><code>flex: 0 1 20%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-sixth-no-grow</td>
+    <td><code>flex: 0 1 16.6666%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-seventh-no-grow</td>
+    <td><code>flex: 0 1 14.2857%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-an-eighth-no-grow</td>
+    <td><code>flex: 0 1 12.50%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-a-ninth-no-grow</td>
+    <td><code>flex: 0 1 11.11%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-each-item-is-10-percent-no-grow<br>sb-each-item-is-a-tenth-no-grow</td>
+    <td><code>flex: 0 1 10%;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-reverse-row-nowrap sb-each-item-is-a-sixth-percent-no-grow">
+    <div>item<div>
+    <div>item<div>
+    <div>item<div>
+</div>
+```
