@@ -16,27 +16,27 @@
     <td><code>display: flex;</code><br><code>flex-flow: row nowrap;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-reverse-row-wrap</td>
+    <td>sb-nested-flex-rev-row-wrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: row-reverse wrap;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-reverse-row-nowrap</td>
+    <td>sb-nested-flex-rev-row-nowrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: row-reverse nowrap;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-column-wrap</td>
+    <td>sb-nested-flex-colu-wrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: column wrap;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-column-nowrap</td>
+    <td>sb-nested-flex-col-nowrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: column nowrap;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-reverse-column-wrap</td>
+    <td>sb-nested-flex-rev-col-wrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: column-reverse wrap;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-reverse-column-nowrap</td>
+    <td>sb-nested-flex-rev-col-nowrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: column-reverse nowrap;</code></td>
   </tr>
 </table>
@@ -45,7 +45,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-wrap sb-nested-flex-column-nowrap">
+<div class="sb-flex-rev-row-wrap sb-nested-flex-col-nowrap">
     <div><span>This div is a a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a a flexbox item and a flexbox container as well</span></div>
@@ -66,7 +66,7 @@
     <td><code>display: inline-flex;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-reverse-wrap</td>
+    <td>sb-nested-flex-rev-wrap</td>
     <td><code>flex-wrap: wrap-reverse;</code></td>
   </tr>
 </table>
@@ -75,7 +75,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-wrap sb-nested-flex-column-wrap sb-nested-flex-reverse-wrap"> 
+<div class="sb-flex-rev-row-wrap sb-nested-flex-col-wrap sb-nested-flex-rev-wrap"> 
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
@@ -90,11 +90,15 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-wrap sb-nested-flex-column-wrap sb-nested-flex-reverse-wrap"> 
+<div class="sb-flex-rev-row-wrap sb-nested-flex-col-wrap sb-nested-flex-rev-wrap"> 
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
     <div class="sb-flex-row-nowrap"><span>This div is a flexbox item and a flexbox container as well, with his own rules</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
 </div>
+
+
+**You can override all nested flexbox rules in this way!**
+
 ```
 <br>
 
@@ -138,7 +142,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-nowrap sb-nested-flex-row-nowrap sb-nested-jc-space-ad">
+<div class="sb-flex-rev-row-nowrap sb-nested-flex-row-nowrap sb-nested-jc-space-ad">
     <div><div>
 </div>
 ```
@@ -184,7 +188,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-nowrap sb-nested-flex-row-nowrap sb-nested-ai-center">
+<div class="sb-flex-rev-row-nowrap sb-nested-flex-row-nowrap sb-nested-ai-center">
     <div><div>
 </div>
 ```
@@ -234,7 +238,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-nowrap sb-nested-flex-row-nowrap sb-nested-ac-space-bn">
+<div class="sb-flex-rev-row-nowrap sb-nested-flex-row-nowrap sb-nested-ac-space-bn">
     <div><div>
 </div>
 ```
