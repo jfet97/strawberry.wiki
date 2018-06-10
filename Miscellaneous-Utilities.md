@@ -39,7 +39,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-row-wrap sb-nested-flex-reverse-column-wrap sb-nested-all-is-centered">
+<div class="sb-flex-row-wrap sb-nested-flex-rev-col-wrap sb-nested-all-is-centered">
     <!-- We are flexbox containers too -->
     <div>
         <h1>I'am centered horizontally and vertically in my flex container</h1>
