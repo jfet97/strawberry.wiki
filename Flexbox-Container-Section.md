@@ -256,7 +256,7 @@
     <td><code>flex: 1 1 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-50</td>
+    <td>sb-each-item-50</td>
     <td><code>flex: 1 1 50%;</code></td>
   </tr>
   <tr>
@@ -338,7 +338,7 @@
     <td><code>flex: 0 1 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-50-nog</td>
+    <td>sb-each-item-50-nog</td>
     <td><code>flex: 0 1 50%;</code></td>
   </tr>
   <tr>
@@ -420,7 +420,7 @@
     <td><code>flex: 1 0 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-50-nos</td>
+    <td>sb-each-item-50-nos</td>
     <td><code>flex: 1 0 50%;</code></td>
   </tr>
   <tr>
@@ -502,7 +502,7 @@
     <td><code>flex: 0 0 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-is-50-nogs</td>
+    <td>sb-each-item-50-nogs</td>
     <td><code>flex: 0 0 50%;</code></td>
   </tr>
   <tr>
