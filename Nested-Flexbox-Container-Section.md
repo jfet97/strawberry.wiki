@@ -24,7 +24,7 @@
     <td><code>display: flex;</code><br><code>flex-flow: row-reverse nowrap;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-colu-wrap</td>
+    <td>sb-nested-flex-col-wrap</td>
     <td><code>display: flex;</code><br><code>flex-flow: column wrap;</code></td>
   </tr>
   <tr>
