@@ -97,8 +97,11 @@
 </div>
 ```
 <br>
+
+
 **You can override all nested flexbox rules in this way!**
-<br>
+<br><br>
+
 
 # justify-content rule
 ## Add these classes to the flexbox container to change the justify-content rule for nested flexbox containers
