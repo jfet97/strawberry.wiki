@@ -89,67 +89,67 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-flex-basis-is-100-percent<br>sb-flex-basis-is-a-hundred-percent</td>
+    <td>sb-flex-basis-100</td>
     <td><code>flex-basis: 100%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-90-percent</td>
+    <td>sb-flex-basis-90</td>
     <td><code>flex-basis: 90%</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-80-percent</td>
+    <td>sb-flex-basis-80</td>
     <td><code>flex-basis: 80%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-70-percent</td>
+    <td>sb-flex-basis-70</td>
     <td><code>flex-basis: 70%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-60-percent</td>
+    <td>sb-flex-basis-60</td>
     <td><code>flex-basis: 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-50-percent<br>sb-flex-basis-a-half</td>
+    <td>sb-flex-basis-50</td>
     <td><code>flex-basis: 50%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-40-percent</td>
+    <td>sb-flex-basis-40</td>
     <td><code>flex-basis: 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-one-third</td>
+    <td>sb-flex-basis-third</td>
     <td><code>flex-basis: 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-30-percent</td>
+    <td>sb-flex-basis-30</td>
     <td><code>flex-basis: 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-25-percent<br>sb-flex-basis-is-a-quarter</td>
+    <td>sb-flex-basis-quarter</td>
     <td><code>flex-basis: 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-20-percent<br>sb-flex-basis-is-a-fifth</td>
+    <td>sb-flex-basis-20</td>
     <td><code>flex-basis: 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-a-sixth-</td>
+    <td>sb-flex-basis-sixth</td>
     <td><code>flex-basis: 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-a-seventh</td>
+    <td>sb-flex-basis-seventh</td>
     <td><code>flex-basis: 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-an-eighth</td>
+    <td>sb-flex-basis-eighth</td>
     <td><code>flex-basis: 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-a-ninth</td>
-    <td><code>flex-basis: 11.11%;</code></td>
+    <td>sb-flex-basis-ninth</td>
+    <td><code>flex-basis: 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-is-10-percent<br>sb-flex-basis-is-a-tenth</td>
+    <td>sb-flex-basis-10</td>
     <td><code>flex-basis: 10%;</code></td>
   </tr>
 </table>
@@ -157,9 +157,9 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-nowrap sb-each-item-is-a-sixth-percent">
+<div class="sb-flex-rev-row-nowrap sb-each-item-sixth">
     <div>item<div>
-    <div class="sb-flex-basis-is-a-tenth-percent">item<div>
+    <div class="sb-flex-basis-10">item<div>
     <div>item<div>
 </div>
 ```
@@ -221,7 +221,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-nowrap sb-each-item-is-a-sixth-percent-no-grow">
+<div class="sb-flex-rev-row-nowrap sb-each-item-50">
     <div>item<div>
     <div class="sb-flex-grow-6">item<div>
     <div>item<div>
@@ -285,7 +285,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-reverse-row-nowrap sb-each-item-is-a-sixth-percent">
+<div class="sb-flex-rev-row-nowrap sb-each-item-60">
     <div>item<div>
     <div class="sb-flex-shrink-3">item<div>
     <div>item<div>
