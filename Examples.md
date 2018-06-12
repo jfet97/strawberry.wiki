@@ -17,6 +17,6 @@
         <div><img src="" alt=""><span>9</span></div>
         <div><img src="" alt=""><span>10</span></div>
         <div><img src="" alt=""><span>11</span></div>
-        <div><img src="" alt="pic"><span>12</span></div>
+        <div><img src="" alt=""><span>12</span></div>
     </div>
 ```
