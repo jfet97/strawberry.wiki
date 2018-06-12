@@ -16,7 +16,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-row-wrap sb-all-is-centered">
+<div class="sb-flex-row sb-wrap sb-all-is-centered">
     <div>I'am centered horizontally and vertically</div>
 </div>
 ```
@@ -28,7 +28,7 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-nested-all-is-centered</td>
+    <td>sb-ne-all-is-centered</td>
     <td><code>justify-content: center;</code><br><code>align-items: center;</code><br><code>align-content: center;</code></td>
   </tr>
 </table>
@@ -37,7 +37,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-row-wrap sb-nested-flex-rev-col-wrap sb-nested-all-is-centered">
+<div class="sb-flex-row sb-wrap sb-n-flex-rev-col- sb-n-wrap sb-n-all-is-centered">
     <!-- We are flexbox containers too -->
     <div>
         <h1>I'am centered horizontally and vertically in my flex container</h1>
