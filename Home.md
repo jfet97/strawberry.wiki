@@ -7,7 +7,7 @@ Browse through the pages by following the links on your right.
 
 <h1>!!! I'm updating wiki according to the new release, so something could go wrong if you follow it!!!</h1>
 
-For now only Container Section is safe.
+For now only Flexbox Container Section is safe.
 
    
  
