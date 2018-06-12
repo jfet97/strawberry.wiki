@@ -2,7 +2,6 @@
 <br><br>
 # flex-direction rule and flex-wrap rule
 ## Add these classes to the flexbox container to automagically force flexbox items to become flexbox containers as well
-### It works only for \<a>, \<div>, \<li> and \<ul> items.
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning for all items</th></tr>
@@ -56,7 +55,6 @@
 
 # wrap-reverse and flex-inline
 ## Add these classes to the flexbox container to change wrap direction and inline rules for nested flexbox containers
-### It works only for \<a>, \<div>, \<li> and \<ul> items.
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning for all items</th></tr>
@@ -105,7 +103,6 @@
 
 # justify-content rule
 ## Add these classes to the flexbox container to change the justify-content rule for nested flexbox containers
-### It works only for \<a>, \<div>, \<li> and \<ul> items.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -151,7 +148,6 @@
 
 # align-items rule
 ## Add these classes to the flexbox container to change the align-items rule for nested flexbox containers
-### It works only for \<a>, \<div>, \<li> and \<ul> items.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -197,7 +193,6 @@
 
 # align-content rule
 ## Add these classes to the flexbox container to change the align-content rule for nested flexbox containers
-### It works only for \<a>, \<div>, \<li> and \<ul> items.
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
