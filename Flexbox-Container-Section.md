@@ -142,7 +142,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-jc-space-ad">
+<div class="sb-flex-rev-row sb-nowrap sb-jc-space-ad">
     <div><div>
 </div>
 ```
@@ -187,7 +187,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-ai-center">
+<div class="sb-flex-rev-row sb-nowrap sb-ai-center">
     <div><div>
 </div>
 ```
@@ -236,7 +236,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-ac-center">
+<div class="sb-flex-rev-row sb-nowrap sb-ac-center">
     <div><div>
 </div>
 ```
