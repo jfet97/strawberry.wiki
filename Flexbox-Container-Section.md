@@ -93,7 +93,8 @@
   </tr>
 </table>
 <br>
-## Obtained rules will have more importance than those without modifiers, so you can use them together to avoid specifying a rule for each value of the width (example number 2)
+
+### Obtained rules will have more importance than those without modifiers, so you can use them together to avoid specifying a rule for each value of the width (example number 2)
 
 **Examples:**
 ```html
