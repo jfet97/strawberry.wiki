@@ -424,7 +424,7 @@
   </tr>
 </table>
 
-## third -> choose flex basis
+## third -> choose flex-basis
  <table>
   <thead>
         <tr><th>Slice</th><th>Meaning</th></tr>
