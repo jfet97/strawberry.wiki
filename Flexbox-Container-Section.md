@@ -74,7 +74,7 @@
 ```
 <br>
 
-## Add these modifiers at the end of the previous classes to change **wrap** rule according to screen's width
+## Add these modifiers at the end of the previous classes to change wrap rule according to screen's width
  <table>
   <thead>
         <tr><th>Modifier</th><th>Meaning</th></tr>
@@ -93,11 +93,17 @@
   </tr>
 </table>
 <br>
+## Obtained rules will have more importance than those without modifiers, so you can use them together to avoid specifying a rule for each value of the width (example number 2)
 
 **Examples:**
 ```html
 <!-- This is a flexbox container -->
 <div class="sb-flex-rev-row sb-wrap-s sb-wrap-m sb-nowrap-l">
+</div>
+```
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-rev-row sb-wrap sb-nowrap-l">
 </div>
 ```
 ### You can change breakpoints -> sass/data/_breakpoints.sass
