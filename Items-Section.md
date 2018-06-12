@@ -20,7 +20,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-row-wrap">
+<div class="sb-flex-row sb-wrap">
     <div class="sb-last-item">I'll be the last item</div>
     <div class="sb-first-item">I'll be the first item</div>
     <div></div>
@@ -73,7 +73,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-row-wrap sb-ac-flex-end">
+<div class="sb-flex-row sb-wrap sb-ac-flex-end">
     <div class="sb-as-flex-start"></div>
     <div></div>
     <div></div>
@@ -157,12 +157,43 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-each-item-sixth">
+<div class="sb-flex-rev-row sb-nowrap sb-items-sixth">
     <div>item<div>
     <div class="sb-flex-basis-10">item<div>
     <div>item<div>
 </div>
 ```
+
+## Add these modifiers at the end of the previous classes to change flex-basis rule according to screen's width
+ <table>
+  <thead>
+        <tr><th>Modifier</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>1000 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 999;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 599;</code></td>
+  </tr>
+</table>
+<br>
+
+**Examples:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-rev-row sb-wrap sb-items-sixth">
+    <div></div>
+    <div class="sb-flex-basis-10-s sb-flex-basis-20-m sb-flex-basis-50-l"></div>
+</div>
+```
+### You can change breakpoints -> sass/data/_breakpoints.sass
+
 <br><br>
 
 
@@ -221,14 +252,43 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-each-item-50">
+<div class="sb-flex-rev-row sb-nowrap sb-items-50">
     <div>item<div>
     <div class="sb-flex-grow-6">item<div>
     <div>item<div>
 </div>
 ```
-<br><br>
 
+## Add these modifiers at the end of the previous classes to change flex-grow rule according to screen's width
+ <table>
+  <thead>
+        <tr><th>Modifier</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>1000 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 999;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 599;</code></td>
+  </tr>
+</table>
+<br>
+
+**Examples:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-rev-row sb-wrap sb-items-sixth">
+    <div></div>
+    <div class="sb-flex-grow-1-s sb-flex-grow-1-m sb-flex-basis-3-l"></div>
+</div>
+```
+### You can change breakpoints -> sass/data/_breakpoints.sass
+<br><br>
 
 # flex-shrink rule
 ## Add these classes to change the flex-shrink rule of an item
@@ -285,9 +345,173 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-each-item-60">
+<div class="sb-flex-rev-row sb-nowrap sb-items-60">
     <div>item<div>
     <div class="sb-flex-shrink-3">item<div>
     <div>item<div>
 </div>
 ```
+
+## Add these modifiers at the end of the previous classes to change flex-shrink rule according to screen's width
+ <table>
+  <thead>
+        <tr><th>Modifier</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>1000 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 999;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 599;</code></td>
+  </tr>
+</table>
+<br>
+
+**Examples:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-rev-row sb-wrap sb-items-sixth">
+    <div></div>
+    <div class="sb-flex-shrink-1-s sb-flex-shrink-2-m sb-flex-shrinks-1-l"></div>
+</div>
+```
+### You can change breakpoints -> sass/data/_breakpoints.sass
+
+<br><br>
+
+# helpers for frequent cases, you can built your own:
+## first -> add the prefix
+ <table>
+  <thead>
+        <tr><th>Slice</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-</td>
+    <td>strawberry prefix</td>
+  </tr>
+</table>
+
+## second -> choose flex-grow and flex-shrink
+ <table>
+  <thead>
+        <tr><th>Slice</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>0-0-</td>
+    <td><code>flex-basis: 0</code><br><code>flex shrink: 0</code></td>
+  </tr>
+  <tr>
+    <td>0-1-</td>
+    <td><code>flex-basis: 0</code><br><code>flex shrink: 1</code></td>
+  </tr>
+  <tr>
+    <td>1-0-</td>
+    <td><code>flex-basis: 1</code><br><code>flex shrink: 0</code></td>
+  </tr>
+  <tr>
+    <td>1-1-</td>
+    <td><code>flex-basis: 1</code><br><code>flex shrink: 1</code></td>
+  </tr>
+</table>
+
+## third -> choose flex basis
+ <table>
+  <thead>
+        <tr><th>Slice</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>100-</td>
+    <td><code>flex-basis: 100%;</code></td>
+  </tr>
+  <tr>
+    <td>90-</td>
+    <td><code>flex-basis: 90%;</code></td>
+  </tr>
+  <tr>
+    <td>80-</td>
+    <td><code>flex-basis: 80%;</code></td>
+  </tr>
+  <tr>
+    <td>70-</td>
+    <td><code>flex-basis: 70%;</code></td>
+  </tr>
+  <tr>
+    <td>60-</td>
+    <td><code>flex-basis: 60%;</code></td>
+  </tr>
+  <tr>
+    <td>50-</td>
+    <td><code>flex-basis: 50%;</code></td>
+  </tr>
+  <tr>
+    <td>40-</td>
+    <td><code>flex-basis: 40%;</code></td>
+  </tr>
+  <tr>
+    <td>third</td>
+    <td><code>flex-basis: 33.3333%;</code></td>
+  </tr>
+  <tr>
+    <td>quarter</td>
+    <td><code>flex-basis: 25%;</code></td>
+  </tr>
+  <tr>
+    <td>20</td>
+    <td><code>flex-basis: 20%;</code></td>
+  </tr>
+  <tr>
+    <td>sixth</td>
+    <td><code>flex-basis: 16.6666%;</code></td>
+  </tr>
+  <tr>
+    <td>seventh</td>
+    <td><code>flex-basis: 14.2857%;</code></td>
+  </tr>
+  <tr>
+    <td>eighth-</td>
+    <td><code>flex-basis: 12.5%;</code></td>
+  </tr>
+  <tr>
+    <td>ninth-</td>
+    <td><code>flex-basis: 11.1111%;</code></td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><code>flex-basis: 10%;</code></td>
+  </tr>
+</table>
+
+## fourth -> choose the width range
+ <table>
+  <thead>
+        <tr><th>Slice</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>1000 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 999;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 599;</code></td>
+  </tr>
+</table>
+
+**Example:**
+```html
+<!-- This is a flexbox container with a general rule: sb-items-20-nog -->
+<div class="sb-flex-rev-row sb-nowrap sb-items-20-nog"> 
+    <div>only this item will follow the general rule<div>
+    <div class="sb-0-1-30-s sb-0-1-30-m sb-0-1-50-l">from 1000px upwards I am bigger<div>
+    <div class="sb-0-1-50-s sb-0-1-50-m sb-0-1-30-l">from 1000px upwards I am smaller<div>
+</div>
+```
+### You can change breakpoints -> sass/data/_breakpoints.sass
