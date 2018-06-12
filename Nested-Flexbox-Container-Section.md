@@ -1,42 +1,26 @@
 # What about nested flexbox?
 <br><br>
-# flex-direction rule and flex-wrap rule
+# flex-display rule and flex-direction rule
 ## Add these classes to the flexbox container to automagically force flexbox items to become flexbox containers as well
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning for all items</th></tr>
   </thead>
   <tr>
-    <td>sb-nested-flex-row-wrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: row wrap;</code></td>
+    <td>sb-n-flex-row</td>
+    <td><code>display: flex;</code><br><code>flex-direction: row;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-row-nowrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: row nowrap;</code></td>
+    <td>sb-n-flex-rev-row</td>
+    <td><code>display: flex;</code><br><code>flex-direction: row-reverse;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-rev-row-wrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: row-reverse wrap;</code></td>
+    <td>sb-n-flex-col</td>
+    <td><code>display: flex;</code><br><code>flex-direction: column;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-rev-row-nowrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: row-reverse nowrap;</code></td>
-  </tr>
-  <tr>
-    <td>sb-nested-flex-col-wrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: column wrap;</code></td>
-  </tr>
-  <tr>
-    <td>sb-nested-flex-col-nowrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: column nowrap;</code></td>
-  </tr>
-  <tr>
-    <td>sb-nested-flex-rev-col-wrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: column-reverse wrap;</code></td>
-  </tr>
-  <tr>
-    <td>sb-nested-flex-rev-col-nowrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: column-reverse nowrap;</code></td>
+    <td>sb-n-flex-rev-col</td>
+    <td><code>display: flex;</code><br><code>flex-direction: column-reverse;</code></td>
   </tr>
 </table>
 
@@ -44,7 +28,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-wrap sb-nested-flex-col-nowrap">
+<div class="sb-flex-rev-row sb-wrap sb-n-flex-col sb-nowrap">
     <div><span>This div is a a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a a flexbox item and a flexbox container as well</span></div>
@@ -53,19 +37,27 @@
 <br>
 
 
-# wrap-reverse and flex-inline
+# wrap, nowrap, wrap-reverse and flex-inline
 ## Add these classes to the flexbox container to change wrap direction and inline rules for nested flexbox containers
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning for all items</th></tr>
   </thead>
   <tr>
-    <td>sb-nested-flex-inline</td>
+    <td>sb-n-flex-inline</td>
     <td><code>display: inline-flex;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-flex-rev-wrap</td>
+    <td>sb-n-wrap</td>
+    <td><code>flex-wrap: wrap;</code></td>
+  </tr>
+  <tr>
+    <td>sb-n-rev-wrap</td>
     <td><code>flex-wrap: wrap-reverse;</code></td>
+  </tr>
+  <tr>
+    <td>sb-n-nowrap</td>
+    <td><code>flex-wrap: nowrap;</code></td>
   </tr>
 </table>
 
@@ -73,13 +65,53 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-wrap sb-nested-flex-col-wrap sb-nested-flex-rev-wrap"> 
+<div class="sb-flex-rev-row sb-wrap sb-n-flex-col sb-n-rev-wrap"> 
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
 </div>
 ```
 <br>
+
+## Add these modifiers at the end of the previous classes to change wrap rule according to screen's width 
+ <table>
+  <thead>
+        <tr><th>Modifier</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>1000 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 999;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 599;</code></td>
+  </tr>
+</table>
+<br>
+## Obtained rules will have more importance than those without modifiers, so you can use them together to avoid specifying a rule for each value of the width (example number 2)
+
+**Examples:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-rev-row sb-wrap sb-n-flex-col sb-n-rev-wrap-s sb-n-wrap-m sb-n-nowrap-l"> 
+    <div><span>This div is a flexbox item and a flexbox container as well</span></div>
+    <div><span>This div is a flexbox item and a flexbox container as well</span></div>
+    <div><span>This div is a flexbox item and a flexbox container as well</span></div>
+</div>
+```
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-rev-row sb-wrap sb-n-flex-col sb-n-wrap sb-n-nowrap-l"> 
+    <div><span>This div is a flexbox item and a flexbox container as well</span></div>
+    <div><span>This div is a flexbox item and a flexbox container as well</span></div>
+    <div><span>This div is a flexbox item and a flexbox container as well</span></div>
+</div>
+```
+### You can change breakpoints -> sass/data/_breakpoints.sass
 
 
 **What if you need a nested flexbox container different from others?** <br>You can override general nested flexbox rules simply adding one of the main flexbox container classes to it.
@@ -88,9 +120,9 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-wrap sb-nested-flex-col-wrap sb-nested-flex-rev-wrap"> 
+<div class="sb-flex-rev-row sb-wrap sb-n-flex-col sb-n-wrap"> 
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
-    <div class="sb-flex-row-nowrap"><span>This div is a flexbox item and a flexbox container as well, with his own rules</span></div>
+    <div class="sb-flex-row sb-nowrap"><span>This div is a flexbox item and a flexbox container as well, with his own rules</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
 </div>
 ```
@@ -108,31 +140,31 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-nested-jc-flex-start</td>
+    <td>sb-n-jc-flex-start</td>
     <td><code>justify-content: flex-start;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-jc-flex-end</td>
+    <td>sb-n-jc-flex-end</td>
     <td><code>justify-content: flex-end;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-jc-center</td>
+    <td>sb-n-jc-center</td>
     <td><code>justify-content: center;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-jc-space-bn</td>
+    <td>sb-n-jc-space-bn</td>
     <td><code>justify-content: space-between;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-jc-space-ad</td>
+    <td>sb-n-jc-space-ad</td>
     <td><code>justify-content: space-around;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-jc-initial</td>
+    <td>sb-n-jc-initial</td>
     <td><code>justify-content: initial;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-jc-inherit</td>
+    <td>sb-n-jc-inherit</td>
     <td><code>justify-content: flex-inherit;</code></td>
   </tr>
 </table>
@@ -140,7 +172,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-nested-flex-row-nowrap sb-nested-jc-space-ad">
+<div class="sb-flex-rev-row sb-nowrap sb-n-flex-row sb-n-nowrap sb-n-jc-space-ad">
     <div><div>
 </div>
 ```
@@ -153,31 +185,31 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-nested-ai-stretch</td>
+    <td>sb-n-ai-stretch</td>
     <td><code>align-items: stretch;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ai-center</td>
+    <td>sb-n-ai-center</td>
     <td><code>align-items: center;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ai-flex-start</td>
+    <td>sb-n-ai-flex-start</td>
     <td><code>align-items: flex-start;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ai-flex-end</td>
+    <td>sb-n-ai-flex-end</td>
     <td><code>align-items: flex-end;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ai-baseline</td>
+    <td>sb-n-ai-baseline</td>
     <td><code>align-items: baseline;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ai-initial</td>
+    <td>sb-n-ai-initial</td>
     <td><code>align-items: initial;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ai-inherit</td>
+    <td>sb-n-ai-inherit</td>
     <td><code>align-items: inherit;</code></td>
   </tr>
 </table>
@@ -185,7 +217,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-nested-flex-row-nowrap sb-nested-ai-center">
+<div class="sb-flex-rev-row sb-nowrap sb-n-flex-row sb-nowrap sb-n-ai-center">
     <div><div>
 </div>
 ```
@@ -198,35 +230,35 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-nested-ac-stretch</td>
+    <td>sb-n-ac-stretch</td>
     <td><code>align-content: stretch;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ac-center</td>
+    <td>sb-n-ac-center</td>
     <td><code>align-content: center;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ac-flex-start</td>
+    <td>sb-n-ac-flex-start</td>
     <td><code>align-content: flex-start;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ac-flex-end</td>
+    <td>sb-n-ac-flex-end</td>
     <td><code>align-content: flex-end;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ac-space-bn</td>
+    <td>sb-n-ac-space-bn</td>
     <td><code>align-content: space-between;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ac-space-ad</td>
+    <td>sb-n-ac-space-ad</td>
     <td><code>align-content: space-around</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ac-initial</td>
+    <td>sb-n-ac-initial</td>
     <td><code>align-content: initial;</code></td>
   </tr>
   <tr>
-    <td>sb-nested-ac-inherit</td>
+    <td>sb-n-ac-inherit</td>
     <td><code>align-content: inherit;</code></td>
   </tr>
 </table>
@@ -234,7 +266,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-nested-flex-row-nowrap sb-nested-ac-space-bn">
+<div class="sb-flex-rev-row sb-nowrap sb-n-flex-row sb-n-nowrap sb-n-ac-space-bn">
     <div><div>
 </div>
 ```
