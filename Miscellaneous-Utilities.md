@@ -2,7 +2,6 @@
 ### Some useful utilities to speed up your work!
 <br><br>
 ## Horizontal and Vertical Alignment Utility
-### It works only for \<a>, \<div>, \<li> and \<ul> elements.
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -24,7 +23,6 @@
 <br><br>
 ## Horizontal and Vertical Alignment Utility for nested flexbox containers 
 ### Add this class to the main flexbox container
-### It works only for \<a>, \<div>, \<li> and \<ul> items.
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
