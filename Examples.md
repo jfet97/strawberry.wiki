@@ -1,4 +1,5 @@
-# Here some useful examples of how powerful this small framework is.
+# Here some useful examples of how powerful this small framework is
+<br><br>
 ## Responsive cards (youtube video)
 [![responsive cards](https://img.youtube.com/vi/3_wwnVdvEJc/0.jpg)](https://www.youtube.com/watch?v=3_wwnVdvEJc)
 
@@ -21,4 +22,5 @@
     </div>
 ```
 
-Click [here](https://github.com/jfet97/strawberry/tree/master/examples/responsive-cards) to view the entire example
+Click [here](https://github.com/jfet97/strawberry/tree/master/examples/responsive-cards) to view the entire example.
+<br><br>
