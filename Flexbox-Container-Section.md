@@ -1,41 +1,25 @@
 # Use these classes to build a flexbox container faster
 <br><br>
-# flex-direction rule and flex-wrap rule
+# display rule and flex-direction rule
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-flex-row-wrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: row wrap;</code></td>
+    <td>sb-flex-row</td>
+    <td><code>display: flex;</code><br><code>flex-direction: row;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-row-nowrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: row nowrap;</code></td>
+    <td>sb-flex-rev-row</td>
+    <td><code>display: flex;</code><br><code>flex-direction: row-reverse;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-rev-row-wrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: row-reverse wrap;</code></td>
+    <td>sb-flex-col</td>
+    <td><code>display: flex;</code><br><code>flex-direction: column;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-rev-row-nowrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: row-reverse nowrap;</code></td>
-  </tr>
-  <tr>
-    <td>sb-flex-col-wrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: column wrap;</code></td>
-  </tr>
-  <tr>
-    <td>sb-flex-col-nowrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: column nowrap;</code></td>
-  </tr>
-  <tr>
-    <td>sb-flex-rev-col-wrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: column-reverse wrap;</code></td>
-  </tr>
-  <tr>
-    <td>sb-flex-rev-col-nowrap</td>
-    <td><code>display: flex;</code><br><code>flex-flow: column-reverse nowrap;</code></td>
+    <td>sb-flex-rev-col</td>
+    <td><code>display: flex;</code><br><code>flex-direction: column-reverse;</code></td>
   </tr>
 </table>
 
@@ -43,12 +27,12 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap">
+<div class="sb-flex-rev-row">
 </div>
 ```
 <br>
 
-# wrap-reverse and flex-inline
+# wrap, nowrap, wrap-reverse and flex-inline
 ## Add these classes to the flexbox container to change wrap direction and inline rules
  <table>
   <thead>
@@ -59,29 +43,66 @@
     <td><code>display: inline-flex;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-rev-wrap</td>
+    <td>sb-wrap</td>
+    <td><code>flex-wrap: wrap;</code></td>
+  </tr>
+  <tr>
+    <td>sb-rev-wrap</td>
     <td><code>flex-wrap: wrap-reverse;</code></td>
+  </tr>
+  <tr>
+    <td>sb-nowrap</td>
+    <td><code>flex-wrap: nowrap;</code></td>
   </tr>
 </table>
 
 **Examples:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-flex-inline">
+<div class="sb-flex-rev-row sb-wrap">
 </div>
 ```
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-wrap sb-flex-rev-wrap">
+<div class="sb-flex-rev-row sb-rev-wrap sb-flex-inline">
 </div>
 ```
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-wrap sb-flex-inline sb-flex-rev-wrap">
+<div class="sb-flex-rev-row sb-rev-wrap">
 </div>
 ```
 <br>
 
+## Add these modifiers at the end of the previous four classes to change **wrap** rule according to screen's width
+ <table>
+  <thead>
+        <tr><th>Modifier</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>1000 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 999;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 599;</code></td>
+  </tr>
+</table>
+<br>
+
+**Examples:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-rev-row sb-wrap-s sb-wrap-m sb-nowrap-l">
+</div>
+```
+### You can change breakpoints -> sass/data/_breakpoints.sass
+
+<br><br>
 # justify-content rule
 ## Add these classes to the flexbox container to change the justify-content rule
  <table>
@@ -231,67 +252,67 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-each-item-100</td>
+    <td>sb-items-100</td>
     <td><code>flex: 1 1 100%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-90</td>
+    <td>sb-items-90</td>
     <td><code>flex: 1 1 90%</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-80</td>
+    <td>sb-items-80</td>
     <td><code>flex: 1 1 80%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-70</td>
+    <td>sb-items-70</td>
     <td><code>flex: 1 1 70%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-60</td>
+    <td>sb-items-60</td>
     <td><code>flex: 1 1 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-50</td>
+    <td>sb-items-50</td>
     <td><code>flex: 1 1 50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-40</td>
+    <td>sb-items-40</td>
     <td><code>flex: 1 1 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-third</td>
+    <td>sb-items-third</td>
     <td><code>flex: 1 1 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-30</td>
+    <td>sb-items-30</td>
     <td><code>flex: 1 1 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-quarter</td>
+    <td>sb-items-quarter</td>
     <td><code>flex: 1 1 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-20</td>
+    <td>sb-items-20</td>
     <td><code>flex: 1 1 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-sixth</td>
+    <td>sb-items-sixth</td>
     <td><code>flex: 1 1 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-seventh</td>
+    <td>sb-items-seventh</td>
     <td><code>flex: 1 1 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>ssb-each-item-eighth</td>
+    <td>sb-items-eighth</td>
     <td><code>flex: 1 1 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-ninth</td>
+    <td>sb-items-ninth</td>
     <td><code>flex: 1 1 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-10</td>
+    <td>sb-items-10</td>
     <td><code>flex: 1 1 10%;</code></td>
   </tr>
 </table>
@@ -299,7 +320,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-each-item-sixth">
+<div class="sb-flex-rev-row sb-nowrap sb-items-sixth">
     <div>item<div>
     <div>item<div>
     <div>item<div>
@@ -313,67 +334,67 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-each-item-100-nog</td>
+    <td>sb-items-100-nog</td>
     <td><code>flex: 0 1 100%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-90-nog</td>
+    <td>sb-items-90-nog</td>
     <td><code>flex: 0 1 90%</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-80-nog</td>
+    <td>sb-items-80-nog</td>
     <td><code>flex: 0 1 80%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-70-nog</td>
+    <td>sb-items-70-nog</td>
     <td><code>flex: 0 1 70%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-60-nog</td>
+    <td>sb-items-60-nog</td>
     <td><code>flex: 0 1 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-50-nog</td>
+    <td>sb-items-50-nog</td>
     <td><code>flex: 0 1 50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-40-nog</td>
+    <td>sb-items-40-nog</td>
     <td><code>flex: 0 1 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-third-nog</td>
+    <td>sb-items-third-nog</td>
     <td><code>flex: 0 1 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-30-nog</td>
+    <td>sb-items-30-nog</td>
     <td><code>flex: 0 1 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-quarter-nog</td>
+    <td>sb-items-quarter-nog</td>
     <td><code>flex: 0 1 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-20-nog</td>
+    <td>sb-items-20-nog</td>
     <td><code>flex: 0 1 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-sixth-nog</td>
+    <td>sb-items-sixth-nog</td>
     <td><code>flex: 0 1 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-seventh-nog</td>
+    <td>sb-items-seventh-nog</td>
     <td><code>flex: 0 1 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>ssb-each-item-eighth-nog</td>
+    <td>sb-items-eighth-nog</td>
     <td><code>flex: 0 1 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-ninth-nog</td>
+    <td>sb-items-ninth-nog</td>
     <td><code>flex: 0 1 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-10-nog</td>
+    <td>sb-items-10-nog</td>
     <td><code>flex: 0 1 10%;</code></td>
   </tr>
 </table>
@@ -381,7 +402,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-each-item-sixth-nog">
+<div class="sb-flex-rev-row sb-nowrap sb-items-sixth-nog">
     <div>item<div>
     <div>item<div>
     <div>item<div>
@@ -395,67 +416,67 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-each-item-100-nos</td>
+    <td>sb-items-100-nos</td>
     <td><code>flex: 1 0 100%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-90-nos</td>
+    <td>sb-items-90-nos</td>
     <td><code>flex: 1 0 90%</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-80-nos</td>
+    <td>sb-items-80-nos</td>
     <td><code>flex: 1 0 80%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-70-nos</td>
+    <td>sb-items-70-nos</td>
     <td><code>flex: 1 0 70%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-60-nos</td>
+    <td>sb-items-60-nos</td>
     <td><code>flex: 1 0 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-50-nos</td>
+    <td>sb-items-50-nos</td>
     <td><code>flex: 1 0 50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-40-nos</td>
+    <td>sb-items-40-nos</td>
     <td><code>flex: 1 0 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-third-nos</td>
+    <td>sb-items-third-nos</td>
     <td><code>flex: 1 0 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-30-nos</td>
+    <td>sb-items-30-nos</td>
     <td><code>flex: 1 0 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-quarter-nos</td>
+    <td>sb-items-quarter-nos</td>
     <td><code>flex: 1 0 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-20-nos</td>
+    <td>sb-items-20-nos</td>
     <td><code>flex: 1 0 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-sixth-nos</td>
+    <td>sb-items-sixth-nos</td>
     <td><code>flex: 1 0 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-seventh-nos</td>
+    <td>sb-items-seventh-nos</td>
     <td><code>flex: 1 0 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>ssb-each-item-eighth-nos</td>
+    <td>sb-items-eighth-nos</td>
     <td><code>flex: 1 0 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-ninth-nos</td>
+    <td>sb-items-ninth-nos</td>
     <td><code>flex: 1 0 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-10-nos</td>
+    <td>sb-items-10-nos</td>
     <td><code>flex: 1 0 10%;</code></td>
   </tr>
 </table>
@@ -463,7 +484,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-each-item-20-nos">
+<div class="sb-flex-rev-row sb-nowrap sb-items-20-nos">
     <div>item<div>
     <div>item<div>
     <div>item<div>
@@ -477,67 +498,67 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-each-item-100-nogs</td>
+    <td>sb-items-100-nogs</td>
     <td><code>flex: 0 0 100%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-90-nogs</td>
+    <td>sb-items-90-nogs</td>
     <td><code>flex: 0 0 90%</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-80-nogs</td>
+    <td>sb-items-80-nogs</td>
     <td><code>flex: 0 0 80%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-70-nogs</td>
+    <td>sb-items-70-nogs</td>
     <td><code>flex: 0 0 70%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-60-nogs</td>
+    <td>sb-items-60-nogs</td>
     <td><code>flex: 0 0 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-50-nogs</td>
+    <td>sb-items-50-nogs</td>
     <td><code>flex: 0 0 50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-40-nogs</td>
+    <td>sb-items-40-nogs</td>
     <td><code>flex: 0 0 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-third-nogs</td>
+    <td>sb-items-third-nogs</td>
     <td><code>flex: 0 0 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-30-nogs</td>
+    <td>sb-items-30-nogs</td>
     <td><code>flex: 0 0 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-quarter-nogs</td>
+    <td>sb-items-quarter-nogs</td>
     <td><code>flex: 0 0 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-20-nogs</td>
+    <td>sb-items-20-nogs</td>
     <td><code>flex: 0 0 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-sixth-nogs</td>
+    <td>sb-items-sixth-nogs</td>
     <td><code>flex: 0 0 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-seventh-nogs</td>
+    <td>sb-items-seventh-nogs</td>
     <td><code>flex: 0 0 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>ssb-each-item-eighth-nogs</td>
+    <td>sb-items-eighth-nogs</td>
     <td><code>flex: 0 0 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-ninth-nogs</td>
+    <td>sb-items-ninth-nogs</td>
     <td><code>flex: 0 0 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-each-item-10-nogs</td>
+    <td>sb-items-10-nogs</td>
     <td><code>flex: 0 0 10%;</code></td>
   </tr>
 </table>
@@ -545,7 +566,7 @@
 **Example:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row-nowrap sb-each-item-sixth-nogs">
+<div class="sb-flex-rev-row sb-nowrap sb-items-sixth-nogs">
     <div>item<div>
     <div>item<div>
     <div>item<div>
