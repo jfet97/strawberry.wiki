@@ -98,7 +98,7 @@
 **Examples:**
 ```html
 <!-- This is a flexbox container -->
-<div class="sb-flex-rev-row sb-wrap sb-n-flex-col sb-n-rev-wrap-s sb-n-wrap-m sb-n-nowrap-l"> 
+<div class="sb-flex-rev-row sb-wrap sb-n-flex-col sb-n-wrap-s sb-n-wrap-m sb-n-nowrap-l"> 
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
     <div><span>This div is a flexbox item and a flexbox container as well</span></div>
