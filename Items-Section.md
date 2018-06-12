@@ -81,8 +81,13 @@
 ```
 <br><br>
 
+## following rules' priority levels if used on the same item:
+  1. general rules + modifiers (-l -m -s)
+  2. helpers 
+  3. general rules
+<br>
 
-# flex-basis rule
+# flex-basis rule (priority: 3)
 ## Add these classes to change the dimension of an item
  <table>
   <thead>
@@ -164,7 +169,7 @@
 </div>
 ```
 
-## Add these modifiers at the end of the previous classes to change flex-basis rule according to screen's width
+## Add these modifiers at the end of the previous classes to change flex-basis rule according to screen's width (priority: 1)
  <table>
   <thead>
         <tr><th>Modifier</th><th>Meaning</th></tr>
@@ -197,7 +202,7 @@
 <br><br>
 
 
-# flex-grow rule
+# flex-grow rule (priority: 3)
 ## Add these classes to change the flex-grow rule of an item
  <table>
   <thead>
@@ -259,7 +264,7 @@
 </div>
 ```
 
-## Add these modifiers at the end of the previous classes to change flex-grow rule according to screen's width
+## Add these modifiers at the end of the previous classes to change flex-grow rule according to screen's width (priority: 1)
  <table>
   <thead>
         <tr><th>Modifier</th><th>Meaning</th></tr>
@@ -290,7 +295,7 @@
 ### You can change breakpoints -> sass/data/_breakpoints.sass
 <br><br>
 
-# flex-shrink rule
+# flex-shrink rule (priority: 3)
 ## Add these classes to change the flex-shrink rule of an item
  <table>
   <thead>
@@ -352,7 +357,7 @@
 </div>
 ```
 
-## Add these modifiers at the end of the previous classes to change flex-shrink rule according to screen's width
+## Add these modifiers at the end of the previous classes to change flex-shrink rule according to screen's width (priority: 1)
  <table>
   <thead>
         <tr><th>Modifier</th><th>Meaning</th></tr>
@@ -384,7 +389,7 @@
 
 <br><br>
 
-# helpers for frequent cases, you can built your own:
+# helpers for frequent cases (priority: 2), you can built your own:
 ## first -> add the prefix
  <table>
   <thead>
