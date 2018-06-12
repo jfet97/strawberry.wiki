@@ -458,23 +458,23 @@
     <td><code>flex-basis: 40%;</code></td>
   </tr>
   <tr>
-    <td>third</td>
+    <td>third-</td>
     <td><code>flex-basis: 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>quarter</td>
+    <td>quarter-</td>
     <td><code>flex-basis: 25%;</code></td>
   </tr>
   <tr>
-    <td>20</td>
+    <td>20-</td>
     <td><code>flex-basis: 20%;</code></td>
   </tr>
   <tr>
-    <td>sixth</td>
+    <td>sixth-</td>
     <td><code>flex-basis: 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>seventh</td>
+    <td>seventh-</td>
     <td><code>flex-basis: 14.2857%;</code></td>
   </tr>
   <tr>
@@ -486,7 +486,7 @@
     <td><code>flex-basis: 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>10</td>
+    <td>10-</td>
     <td><code>flex-basis: 10%;</code></td>
   </tr>
 </table>
