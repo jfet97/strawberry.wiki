@@ -52,12 +52,12 @@
 
 **Examples:**
 ```html
-<!-- This is a flexbox container only from 600px to 999px -->
+<!-- This is a flexbox container only from 600px to 992px -->
 <div class="sb-flex-row-m">
 </div>
 ```
 ```html
-<!-- This is a flexbox container with direction = row from 0px to 999px / direction = col from 1000px -->
+<!-- This is a flexbox container with direction = row from 0px to 992px / direction = col from 992px -->
 <div class="sb-flex-row sb-flex-col-l">
 </div>
 ```
