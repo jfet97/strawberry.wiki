@@ -158,7 +158,7 @@
 <!-- This is a flexbox container -->
 <div class="sb-flex-row sb-wrap">
     <div></div>
-    <div class="sb-last-item-s sb-last-item-m sb-first-item-l></div>
+    <div class="sb-last-item-s sb-last-item-m sb-first-item-l"></div>
     <div></div>
 </div>
 ```
@@ -166,7 +166,7 @@
 <!-- This is a flexbox container -->
 <div class="sb-flex-row sb-wrap">
     <div></div>
-    <div class="sb-last-item sb-first-item-l></div>
+    <div class="sb-last-item sb-first-item-l"></div>
     <div></div>
 </div>
 ```
