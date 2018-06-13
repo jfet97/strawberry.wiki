@@ -61,6 +61,7 @@
 <div class="sb-flex-row sb-flex-col-l">
 </div>
 ```
+### You can change breakpoints -> sass/data/_breakpoints.sass
 <br>
 
 <br>
