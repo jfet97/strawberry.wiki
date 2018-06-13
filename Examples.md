@@ -23,6 +23,7 @@
 ```
 
 Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/responsive-cards) to view the entire example.
+You can try it [here](https://jfet97.github.io/strawberry/examples/responsive-cards/index2.html).
 <br><br>
 ## Navbar (youtube video)
 [![responsive cards](https://img.youtube.com/vi/RZ1gASZ2PkY/0.jpg)](https://www.youtube.com/watch?v=RZ1gASZ2PkY)
@@ -46,3 +47,4 @@ Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/resp
 ```
 
 Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/navbar) to view the entire example.
+You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.html).
