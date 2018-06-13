@@ -61,7 +61,7 @@
     <div class="sb-order-1"></div>
 </div>
 ```
-<br><br>
+<br>
 
 ## Add these modifiers at the end of the previous classes to change order rule according to screen's width
  <table>
@@ -103,8 +103,9 @@
 </div>
 ```
 ### You can change breakpoints -> sass/data/_breakpoints.sass
+<br><br>
 
-## Helpers (with highest priority):
+## Helpers (with higher priority than previous ones):
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -118,17 +119,59 @@
     <td><code>order: 1000000;</code></td>
   </tr>
 </table>
-
-
 **Example:**
 ```html
 <!-- This is a flexbox container -->
 <div class="sb-flex-row sb-wrap">
-    <div class="sb-last-item">I'll be the last item</div>
-    <div class="sb-first-item">I'll be the first item</div>
+    <div class="sb-last-item"></div>
+    <div></div>
     <div></div>
 </div>
 ```
+<br>
+
+## Add these modifiers at the end of the previous two classes to change order rule according to screen's width
+ <table>
+  <thead>
+        <tr><th>Modifier</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>1000 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 999;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 599;</code></td>
+  </tr>
+</table>
+<br>
+
+### Obtained rules will have more importance than those without modifiers, so you can use them together to avoid specifying a rule for each value of the width (example number 2)
+
+**Examples:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-row sb-wrap">
+    <div></div>
+    <div class="sb-last-item-s sb-last-item-m sb-first-item-l></div>
+    <div></div>
+</div>
+```
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-row sb-wrap">
+    <div></div>
+    <div class="sb-last-item sb-first-item-l></div>
+    <div></div>
+</div>
+```
+### You can change breakpoints -> sass/data/_breakpoints.sass
+<br><br>
+
 <br><br>
 # align-self rule
 ## Add this classes to an item to change align-self rule
