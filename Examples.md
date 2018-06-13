@@ -50,10 +50,8 @@ Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/navb
 You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.html).
 <br><br>
 ## Mobile reordering
-![mobile](https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering/mobile.png)
-![](https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering/mobile.png)
-
-<p align="center"><img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering/mobile.png" width="300px"></p>
+<img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/blob/master/docs/examples/mobile-reordering/tablet-pc.png" height="450px">
+<img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/blob/master/docs/examples/mobile-reordering/mobile.png" height="450px">
 
 
 
@@ -61,20 +59,51 @@ You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.
 ### Strawberry's Code Used
 
 ```html
-<ul class="sb-flex-row sb-wrap sb-nowrap-l">
-    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
-    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
-    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
-    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
-    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
-    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
+    <header class="sb-order-1-s">
+        <h1></h1>
+    </header>
 
-    <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><span></span></li>
-    <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><span></span></li>
-    <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><span></span></li>
-    <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><span></span></li>
-</ul>
+    <nav class="sb-order-0-s">
+
+        <!-- Here like navbar example -->
+        <ul class="sb-flex-row sb-wrap sb-nowrap-l">
+
+            <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><a href="#"></a></li>
+            <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><a href="#"></a></li>
+            <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><a href="#"></a></li>
+            <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><a href="#"></a></li>
+            <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><a href="#"></a></li>
+            <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><a href="#"></a></li>
+
+            <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><a href=""><i></i></a></li>
+            <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><a href=""><i></i></a></li>
+            <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><a href=""><i></i></a></li>
+            <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><a href=""><i></i></a></li>
+     
+        </ul>
+    </nav>
+
+    <section class="sb-order-4-s">
+        <img src="">
+    </section>
+
+    <section class="sb-order-2-s">
+      <p></p>
+      <p></p>
+    </section>
+
+    <section class="sb-order-3-s">
+      <form>
+        <input type="" placeholder="">
+        <input type="l" placeholder="">
+        <input type="" value="">
+      </form>
+    </section>
+
+    <footer class="sb-last-item">
+      <p></p>
+    </footer>
 ```
 
-Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/navbar) to view the code.
-You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.html).
+Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering) to view the code.
+You can try it [here](https://jfet97.github.io/strawberry/examples/mobile-reordering/index.html).
