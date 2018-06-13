@@ -59,6 +59,7 @@ You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.
 ### Strawberry's Code Used
 
 ```html
+<div class="sb-flex-col-s">
     <header class="sb-order-1-s">
         <h1></h1>
     </header>
@@ -103,6 +104,8 @@ You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.
     <footer class="sb-last-item">
       <p></p>
     </footer>
+
+</div>
 ```
 
 Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering) to view the code.
