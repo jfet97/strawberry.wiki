@@ -38,15 +38,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 
@@ -115,15 +115,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 <br>
