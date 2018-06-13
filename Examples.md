@@ -50,8 +50,8 @@ Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/navb
 You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.html).
 <br><br>
 ## Mobile reordering
-<img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/blob/master/docs/examples/mobile-reordering/tablet-pc.png" height="450px">
-<img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/blob/master/docs/examples/mobile-reordering/mobile.png" height="450px">
+<img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/blob/master/docs/examples/mobile-reordering/tablet-pc.png" height="400px">
+<img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/blob/master/docs/examples/mobile-reordering/mobile.png" height="400px">
 
 
 
