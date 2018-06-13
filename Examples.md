@@ -112,7 +112,7 @@ You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.
 Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering) to view the code.
 You can try it [here](https://jfet97.github.io/strawberry/examples/mobile-reordering/index.html).
 <br><br>
-## Slider
+## Slider navbar
 <img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/blob/master/docs/examples/slider/pic.png" height="350px">
 
 
