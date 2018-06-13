@@ -44,15 +44,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 
@@ -60,17 +60,17 @@
 ```html
 <!-- This is a flexbox container -->
 <div class="sb-flex-rev-row sb-wrap sb-n-flex-col-m">
-    <div><span>This div is a a flexbox item and a flexbox container as well only from 600px to 999px</span></div>
-    <div><span>This div is a a flexbox item and a flexbox container as well only from 600px to 999px</span></div>
-    <div><span>This div is a a flexbox item and a flexbox container as well only from 600px to 999px</span></div>
+    <div><span>This div is a a flexbox item and a flexbox container as well only from 600px to 992px</span></div>
+    <div><span>This div is a a flexbox item and a flexbox container as well only from 600px to 992px</span></div>
+    <div><span>This div is a a flexbox item and a flexbox container as well only from 600px to 992px</span></div>
 </div>
 ```
 ```html
 <!-- This is a flexbox container -->
 <div class="sb-flex-rev-row sb-wrap sb-n-flex-col sb-n-flex-row-l">
-    <div><span>This div is a a flexbox item and a flexbox container as well (col from 0px to 999px, row from 1000px)</span></div>
-    <div><span>This div is a a flexbox item and a flexbox container as well (col from 0px to 999px, row from 1000px)</span></div>
-    <div><span>This div is a a flexbox item and a flexbox container as well (col from 0px to 999px, row from 1000px)</span></div>
+    <div><span>This div is a a flexbox item and a flexbox container as well (col from 0px to 992px, row from 992px)</span></div>
+    <div><span>This div is a a flexbox item and a flexbox container as well (col from 0px to 992px, row from 992px)</span></div>
+    <div><span>This div is a a flexbox item and a flexbox container as well (col from 0px to 992px, row from 992px)</span></div>
 </div>
 ```
 ### You can change breakpoints -> sass/data/_breakpoints.sass
@@ -119,15 +119,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 <br>
