@@ -73,6 +73,7 @@
     <div><span>This div is a a flexbox item and a flexbox container as well (col from 0px to 999px, row from 1000px)</span></div>
 </div>
 ```
+### You can change breakpoints -> sass/data/_breakpoints.sass
 <br>
 
 # wrap, nowrap, wrap-reverse and flex-inline
