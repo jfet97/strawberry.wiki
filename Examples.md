@@ -95,7 +95,7 @@ You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.
     <section class="sb-order-3-s">
       <form>
         <input type="" placeholder="">
-        <input type="l" placeholder="">
+        <input type="" placeholder="">
         <input type="" value="">
       </form>
     </section>
