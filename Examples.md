@@ -51,11 +51,10 @@ You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.
 <br><br>
 ## Mobile reordering
 ![mobile](https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering/mobile.png)
-
+![](https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering/mobile.png)
 
 <p align="center"><img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering/mobile.png" width="300px"></p>
 
-![tablet pc](https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering/mobile.png)
 
 
 
