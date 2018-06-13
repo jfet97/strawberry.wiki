@@ -107,7 +107,7 @@
 ```
 <br>
 
-## Add these modifiers at the end of the previous classes to change wrap rule according to screen's width
+## Add these modifiers at the end of the previous classes to change wrap rule and flex-inline according to screen's width
  <table>
   <thead>
         <tr><th>Modifier</th><th>Meaning</th></tr>
