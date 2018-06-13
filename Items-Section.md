@@ -119,6 +119,7 @@
     <td><code>order: 1000000;</code></td>
   </tr>
 </table>
+
 **Example:**
 ```html
 <!-- This is a flexbox container -->
