@@ -28,7 +28,7 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-ne-all-is-centered</td>
+    <td>sb-n-all-is-centered</td>
     <td><code>justify-content: center;</code><br><code>align-items: center;</code><br><code>align-content: center;</code></td>
   </tr>
 </table>
