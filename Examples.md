@@ -60,6 +60,7 @@ You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.
 
 ```html
 <div class="sb-flex-col-s">
+
     <header class="sb-order-1-s">
         <h1></h1>
     </header>
