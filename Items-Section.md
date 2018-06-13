@@ -43,7 +43,7 @@
   </tr>
   <tr>
     <td>sb-order-9</td>
-    <td><code>order: 9;;</code></td>
+    <td><code>order: 9;</code></td>
   </tr>
   <tr>
     <td>sb-order-10</td>
