@@ -356,6 +356,10 @@
     <td>sb-items-10</td>
     <td><code>flex: 1 1 10%;</code></td>
   </tr>
+  <tr>
+    <td>sb-items-auto</td>
+    <td><code>flex: 1 1 auto;</code></td>
+  </tr>
 </table>
 
 **Example:**
@@ -437,6 +441,10 @@
   <tr>
     <td>sb-items-10-nog</td>
     <td><code>flex: 0 1 10%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-items-auto-nog</td>
+    <td><code>flex: 0 1 auto;</code></td>
   </tr>
 </table>
 
@@ -520,6 +528,10 @@
     <td>sb-items-10-nos</td>
     <td><code>flex: 1 0 10%;</code></td>
   </tr>
+  <tr>
+    <td>sb-items-auto-nos</td>
+    <td><code>flex: 1 0 auto;</code></td>
+  </tr>
 </table>
 
 **Example:**
@@ -601,6 +613,10 @@
   <tr>
     <td>sb-items-10-nogs</td>
     <td><code>flex: 0 0 10%;</code></td>
+  </tr>
+  <tr>
+    <td>sb-items-auto-nogs</td>
+    <td><code>flex: 0 0 auto;</code></td>
   </tr>
 </table>
 
