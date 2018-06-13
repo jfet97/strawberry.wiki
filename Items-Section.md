@@ -70,15 +70,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 <br>
@@ -138,15 +138,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 <br>
@@ -323,15 +323,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 <br>
@@ -418,15 +418,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 <br>
@@ -511,15 +511,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 <br>
@@ -645,15 +645,15 @@
   </thead>
   <tr>
     <td>-l</td>
-    <td><code>1000 <= width;</code></td>
+    <td><code>992 <= width;</code></td>
   </tr>
   <tr>
     <td>-m</td>
-    <td><code>600 <= width <= 999;</code></td>
+    <td><code>600 <= width <= 992;</code></td>
   </tr>
   <tr>
     <td>-s</td>
-    <td><code>width <= 599;</code></td>
+    <td><code>width <= 600;</code></td>
   </tr>
 </table>
 
@@ -662,8 +662,8 @@
 <!-- This is a flexbox container with a general rule: sb-items-20-nog -->
 <div class="sb-flex-rev-row sb-nowrap sb-items-20-nog"> 
     <div>only this item will follow the general rule<div>
-    <div class="sb-0-1-30-s sb-0-1-30-m sb-0-1-50-l">from 1000px upwards I am bigger<div>
-    <div class="sb-0-1-50-s sb-0-1-50-m sb-0-1-30-l">from 1000px upwards I am smaller<div>
+    <div class="sb-0-1-30-s sb-0-1-30-m sb-0-1-50-l">from 992px upwards I am bigger<div>
+    <div class="sb-0-1-50-s sb-0-1-50-m sb-0-1-30-l">from 992px upwards I am smaller<div>
 </div>
 ```
 ### You can change breakpoints -> sass/data/_breakpoints.sass
