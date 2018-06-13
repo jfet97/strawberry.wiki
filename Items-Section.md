@@ -1,6 +1,67 @@
 # order rule
 ## Add this classes to an item to change order rule
 
+<table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-order-0</td>
+    <td><code>order: 0;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-1</td>
+    <td><code>order: 1;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-2</td>
+    <td><code>order: 2;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-3</td>
+    <td><code>order: 3;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-4</td>
+    <td><code>order: 4;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-5</td>
+    <td><code>order: 5;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-6</td>
+    <td><code>order: 6;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-7</td>
+    <td><code>order: 7;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-8</td>
+    <td><code>order: 8;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-9</td>
+    <td><code>order: 9;;</code></td>
+  </tr>
+  <tr>
+    <td>sb-order-10</td>
+    <td><code>order: 10;</code></td>
+  </tr>
+</table>
+
+
+**Example:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-row sb-wrap">
+    <div class="sb-order-2"></div>
+    <div></div>
+    <div class="sb-order-1"></div>
+</div>
+```
+<br><br>
 
 <table>
   <thead>
