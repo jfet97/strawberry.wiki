@@ -30,7 +30,7 @@ Click [here](https://github.com/jfet97/strawberry/tree/master/examples/navbar) t
 ### Strawberry's Code Used
 
 ```html
-<ul class="sb-flex-row sb-wrap-s sb-wrap-m sb-nowrap-l">
+<ul class="sb-flex-row sb-wrap sb-nowrap-l">
     <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
     <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
     <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
