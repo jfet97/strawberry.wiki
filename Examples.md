@@ -22,7 +22,7 @@
 </div>
 ```
 
-Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/responsive-cards) to view the entire example.
+Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/responsive-cards) to view the code.
 You can try it [here](https://jfet97.github.io/strawberry/examples/responsive-cards/index2.html).
 <br><br>
 ## Navbar (youtube video)
@@ -46,5 +46,5 @@ You can try it [here](https://jfet97.github.io/strawberry/examples/responsive-ca
 </ul>
 ```
 
-Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/navbar) to view the entire example.
+Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/navbar) to view the code.
 You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.html).
