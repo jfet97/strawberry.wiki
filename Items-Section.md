@@ -304,6 +304,10 @@
     <td>sb-flex-basis-10</td>
     <td><code>flex-basis: 10%;</code></td>
   </tr>
+  <tr>
+    <td>sb-flex-basis-auto</td>
+    <td><code>flex-basis: auto;</code></td>
+  </tr>
 </table>
 
 **Example:**
@@ -636,6 +640,10 @@
     <td>10-</td>
     <td><code>flex-basis: 10%;</code></td>
   </tr>
+  <tr>
+    <td>auto-</td>
+    <td><code>flex-basis: auto;</code></td>
+  </tr> 
 </table>
 
 ## fourth -> choose the width range
