@@ -111,3 +111,45 @@ You can try it [here](https://jfet97.github.io/strawberry/examples/navbar/index.
 
 Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/mobile-reordering) to view the code.
 You can try it [here](https://jfet97.github.io/strawberry/examples/mobile-reordering/index.html).
+<br><br>
+## Slider
+<img alt="strawberry-css logo" src="https://github.com/jfet97/strawberry/blob/master/docs/examples/slider/pic.png" height="350px">
+
+
+
+
+### Strawberry's Code Used
+
+```html
+<nav>
+    <ul class="sb-flex-row sb-nowrap sb-n-flex-row">
+        
+        <li class="sb-flex-grow-0 sb-n-flex-row">
+            <a class="sb-ai-center" href="#"><span></span></a>
+        </li>
+        
+        <li class="sb-n-flex-row">
+            <a class="sb-ai-center" href="#"><span></span></a>
+        </li>
+        
+        <li class="sb-n-flex-row">
+            <a class="sb-ai-center" href="#"><span></span></a>
+        </li>
+        
+        <li class="sb-n-flex-row">
+            <a class="sb-ai-center" href="#"><span></li>
+        
+        <li class="sb-n-flex-row">
+            <a class="sb-ai-center" href="#"><span></span></a>
+        </li>
+        
+        <li class="sb-flex-grow-0 sb-n-flex-row">
+          <a class="sb-ai-center" href="#"><span></span></a>
+        </li>
+
+    </ul>
+/nav>
+```
+
+Click [here](https://github.com/jfet97/strawberry/tree/master/docs/examples/slider) to view the code.
+You can try it [here](https://jfet97.github.io/strawberry/examples/slider/index.html).
