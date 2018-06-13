@@ -30,6 +30,39 @@
 <div class="sb-flex-rev-row">
 </div>
 ```
+## Add these modifiers at the end of the previous classes to change flex-direction rule according to screen's width (higher priority than previous ones)
+###  You can also decide to activate the display:flex rule only in a certain range of width
+ <table>
+  <thead>
+        <tr><th>Modifier</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>1000 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 999;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 599;</code></td>
+  </tr>
+</table>
+
+**Examples:**
+```html
+<!-- This is a flexbox container only from 600px to 999px -->
+<div class="sb-flex-row-m">
+</div>
+```
+```html
+<!-- This is a flexbox container with direction = row from 0px to 999px / direction = col from 1000px -->
+<div class="sb-flex-row sb-flex-col-l">
+</div>
+```
+<br>
+
 <br>
 
 # wrap, nowrap, wrap-reverse and flex-inline
