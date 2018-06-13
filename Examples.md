@@ -22,5 +22,27 @@
 </div>
 ```
 
-Click [here](https://github.com/jfet97/strawberry/tree/master/examples/responsive-cards) to view the entire example.
+Click [here](https://github.com/jfet97/strawberry/tree/master/examples/navbar) to view the entire example.
 <br><br>
+## Navbar (youtube video)
+[![responsive cards](https://img.youtube.com/vi/RZ1gASZ2PkY/0.jpg)](https://www.youtube.com/watch?v=RZ1gASZ2PkY)
+
+### Strawberry's Code Used
+
+```html
+<ul class="sb-flex-row sb-wrap-s sb-wrap-m sb-nowrap-l">
+    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
+    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
+    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
+    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
+    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
+    <li class="sb-flex-basis-100-s sb-flex-basis-50-m sb-flex-grow-3-l"><span></span></li>
+
+    <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><span></span></li>
+    <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><span></span></li>
+    <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><span></span></li>
+    <li class="sb-flex-basis-50-s sb-flex-basis-quarter-m sb-flex-grow-1-l"><span></span></li>
+</ul>
+```
+
+Click [here](https://github.com/jfet97/strawberry/tree/master/examples/responsive-cards) to view the entire example.
