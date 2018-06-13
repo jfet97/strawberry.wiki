@@ -63,6 +63,48 @@
 ```
 <br><br>
 
+## Add these modifiers at the end of the previous classes to change order rule according to screen's width
+ <table>
+  <thead>
+        <tr><th>Modifier</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>1000 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 999;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 599;</code></td>
+  </tr>
+</table>
+<br>
+
+### Obtained rules will have more importance than those without modifiers, so you can use them together to avoid specifying a rule for each value of the width (example number 2)
+
+**Examples:**
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-row sb-wrap">
+    <div class="sb-order-2-s sb-order-2-m sb-order-1-l"></div>
+    <div></div>
+    <div class="sb-order-1-s sb-order-1-m sb-order-2-l"></div>
+</div>
+```
+```html
+<!-- This is a flexbox container -->
+<div class="sb-flex-row sb-wrap">
+    <div class="sb-order-2 sb-order-1-l"></div>
+    <div></div>
+    <div class="sb-order-1 sb-order-2-l"></div>
+</div>
+```
+### You can change breakpoints -> sass/data/_breakpoints.sass
+
+## Helpers (with highest priority):
 <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
