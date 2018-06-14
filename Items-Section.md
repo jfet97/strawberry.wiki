@@ -645,6 +645,10 @@
     <td><code>flex-basis: 10%;</code></td>
   </tr>
   <tr>
+    <td>10-</td>
+    <td><code>flex-basis: 0;</code></td>
+  </tr>
+  <tr>
     <td>auto-</td>
     <td><code>flex-basis: auto;</code></td>
   </tr> 
