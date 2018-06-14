@@ -1,6 +1,6 @@
 # Use these classes to build a flexbox container faster
 <br><br>
-# display rule and flex-direction rule **[container-1]**
+# display rule and flex-direction rule
  <table>
   <thead>
         <tr><th>Class</th><th>Meaning</th></tr>
@@ -66,7 +66,7 @@
 
 <br>
 
-# wrap, nowrap, wrap-reverse and flex-inline  **[container-1]**
+# wrap, nowrap, wrap-reverse and flex-inline
 ## Add these classes to the flexbox container to change wrap direction and inline rules
  <table>
   <thead>
@@ -144,7 +144,7 @@
 ### You can change breakpoints -> sass/data/_breakpoints.sass
 
 <br><br>
-# justify-content rule **[container-3]**
+# justify-content rule
 ## Add these classes to the flexbox container to change the justify-content rule
  <table>
   <thead>
@@ -283,7 +283,7 @@
 ```
 <br>
 
-#  flex rule **[container-4]**
+#  flex rule
 ## Add these classes to change items dimension
 <br><br>
 
