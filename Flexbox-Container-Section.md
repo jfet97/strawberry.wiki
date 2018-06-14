@@ -293,76 +293,76 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-items-100</td>
+    <td>sb-items-1-1-100</td>
     <td><code>flex: 1 1 100%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-90</td>
+    <td>sb-items-1-1-90</td>
     <td><code>flex: 1 1 90%</code></td>
   </tr>
   <tr>
-    <td>sb-items-80</td>
+    <td>sb-items-1-1-80</td>
     <td><code>flex: 1 1 80%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-70</td>
+    <td>sb-items-1-1-70</td>
     <td><code>flex: 1 1 70%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-60</td>
+    <td>sb-items-1-1-60</td>
     <td><code>flex: 1 1 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-50</td>
+    <td>sb-items-1-1-50</td>
     <td><code>flex: 1 1 50%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-40</td>
+    <td>sb-items-1-1-40</td>
     <td><code>flex: 1 1 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-third</td>
+    <td>sb-items-1-1-third</td>
     <td><code>flex: 1 1 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-30</td>
+    <td>sb-items-1-1-30</td>
     <td><code>flex: 1 1 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-quarter</td>
+    <td>sb-items-1-1-quarter</td>
     <td><code>flex: 1 1 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-20</td>
+    <td>sb-items-1-1-20</td>
     <td><code>flex: 1 1 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-sixth</td>
+    <td>sb-items-1-1-sixth</td>
     <td><code>flex: 1 1 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-seventh</td>
+    <td>sb-items-1-1-seventh</td>
     <td><code>flex: 1 1 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-eighth</td>
+    <td>sb-items-1-1-eighth</td>
     <td><code>flex: 1 1 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-ninth</td>
+    <td>sb-items-1-1-ninth</td>
     <td><code>flex: 1 1 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-10</td>
+    <td>sb-items-1-1-10</td>
     <td><code>flex: 1 1 10%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-0</td>
+    <td>sb-items-1-1-0</td>
     <td><code>flex: 1 1 0;</code></td>
   </tr>
   <tr>
   <tr>
-    <td>sb-items-auto</td>
+    <td>sb-items-1-1-auto</td>
     <td><code>flex: 1 1 auto;</code></td>
   </tr>
 </table>
@@ -384,76 +384,76 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-items-100-nog</td>
+    <td>sb-items-0-1-100-nog</td>
     <td><code>flex: 0 1 100%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-90-nog</td>
+    <td>sb-items-0-1-90-nog</td>
     <td><code>flex: 0 1 90%</code></td>
   </tr>
   <tr>
-    <td>sb-items-80-nog</td>
+    <td>sb-items-0-1-80-nog</td>
     <td><code>flex: 0 1 80%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-70-nog</td>
+    <td>sb-items-0-1-70-nog</td>
     <td><code>flex: 0 1 70%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-60-nog</td>
+    <td>sb-items-0-1-60-nog</td>
     <td><code>flex: 0 1 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-50-nog</td>
+    <td>sb-items-0-1-50-nog</td>
     <td><code>flex: 0 1 50%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-40-nog</td>
+    <td>sb-items-0-1-40-nog</td>
     <td><code>flex: 0 1 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-third-nog</td>
+    <td>sb-items-0-1-third-nog</td>
     <td><code>flex: 0 1 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-30-nog</td>
+    <td>sb-items-0-1-30-nog</td>
     <td><code>flex: 0 1 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-quarter-nog</td>
+    <td>sb-items-0-1-quarter-nog</td>
     <td><code>flex: 0 1 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-20-nog</td>
+    <td>sb-items-0-1-20-nog</td>
     <td><code>flex: 0 1 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-sixth-nog</td>
+    <td>sb-items-0-1-sixth-nog</td>
     <td><code>flex: 0 1 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-seventh-nog</td>
+    <td>sb-items-0-1-seventh-nog</td>
     <td><code>flex: 0 1 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-eighth-nog</td>
+    <td>sb-items-0-1-eighth-nog</td>
     <td><code>flex: 0 1 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-ninth-nog</td>
+    <td>sb-items-0-1-ninth-nog</td>
     <td><code>flex: 0 1 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-10-nog</td>
+    <td>sb-items-0-1-10-nog</td>
     <td><code>flex: 0 1 10%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-0-nog</td>
+    <td>sb-items-0-1-0-nog</td>
     <td><code>flex: 0 1 0;</code></td>
   </tr>
   <tr>
   <tr>
-    <td>sb-items-auto-nog</td>
+    <td>sb-items-0-1-auto-nog</td>
     <td><code>flex: 0 1 auto;</code></td>
   </tr>
 </table>
@@ -475,71 +475,71 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-items-100-nos</td>
+    <td>sb-items-1-0-100-nos</td>
     <td><code>flex: 1 0 100%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-90-nos</td>
+    <td>sb-items-1-0-90-nos</td>
     <td><code>flex: 1 0 90%</code></td>
   </tr>
   <tr>
-    <td>sb-items-80-nos</td>
+    <td>sb-items-1-0-80-nos</td>
     <td><code>flex: 1 0 80%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-70-nos</td>
+    <td>sb-items-1-0-70-nos</td>
     <td><code>flex: 1 0 70%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-60-nos</td>
+    <td>sb-items-1-0-60-nos</td>
     <td><code>flex: 1 0 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-50-nos</td>
+    <td>sb-items-1-0-50-nos</td>
     <td><code>flex: 1 0 50%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-40-nos</td>
+    <td>sb-items-1-0-40-nos</td>
     <td><code>flex: 1 0 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-third-nos</td>
+    <td>sb-items-1-0-third-nos</td>
     <td><code>flex: 1 0 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-30-nos</td>
+    <td>sb-items-1-0-30-nos</td>
     <td><code>flex: 1 0 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-quarter-nos</td>
+    <td>sb-items-1-0-quarter-nos</td>
     <td><code>flex: 1 0 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-20-nos</td>
+    <td>sb-items-1-0-20-nos</td>
     <td><code>flex: 1 0 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-sixth-nos</td>
+    <td>sb-items-1-0-sixth-nos</td>
     <td><code>flex: 1 0 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-seventh-nos</td>
+    <td>sb-items-1-0-seventh-nos</td>
     <td><code>flex: 1 0 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-eighth-nos</td>
+    <td>sb-items-1-0-eighth-nos</td>
     <td><code>flex: 1 0 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-ninth-nos</td>
+    <td>sb-items-1-0-ninth-nos</td>
     <td><code>flex: 1 0 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-10-nos</td>
+    <td>sb-items-1-0-10-nos</td>
     <td><code>flex: 1 0 10%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-0-nos</td>
+    <td>sb-items-1-0-0-nos</td>
     <td><code>flex: 1 0 0;</code></td>
   </tr>
   <tr>
@@ -566,71 +566,71 @@
         <tr><th>Class</th><th>Meaning</th></tr>
   </thead>
   <tr>
-    <td>sb-items-100-nogs</td>
+    <td>sb-items-0-0-100-nogs</td>
     <td><code>flex: 0 0 100%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-90-nogs</td>
+    <td>sb-items-0-0-90-nogs</td>
     <td><code>flex: 0 0 90%</code></td>
   </tr>
   <tr>
-    <td>sb-items-80-nogs</td>
+    <td>sb-items-0-0-80-nogs</td>
     <td><code>flex: 0 0 80%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-70-nogs</td>
+    <td>sb-items-0-0-70-nogs</td>
     <td><code>flex: 0 0 70%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-60-nogs</td>
+    <td>sb-items-0-0-60-nogs</td>
     <td><code>flex: 0 0 60%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-50-nogs</td>
+    <td>sb-items-0-0-50-nogs</td>
     <td><code>flex: 0 0 50%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-40-nogs</td>
+    <td>sb-items-0-0-40-nogs</td>
     <td><code>flex: 0 0 40%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-third-nogs</td>
+    <td>sb-items-0-0-third-nogs</td>
     <td><code>flex: 0 0 33.3333%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-30-nogs</td>
+    <td>sb-items-0-0-30-nogs</td>
     <td><code>flex: 0 0 30%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-quarter-nogs</td>
+    <td>sb-items-0-0-quarter-nogs</td>
     <td><code>flex: 0 0 25%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-20-nogs</td>
+    <td>sb-items-0-0-20-nogs</td>
     <td><code>flex: 0 0 20%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-sixth-nogs</td>
+    <td>sb-items-0-0-sixth-nogs</td>
     <td><code>flex: 0 0 16.6666%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-seventh-nogs</td>
+    <td>sb-items-0-0-seventh-nogs</td>
     <td><code>flex: 0 0 14.2857%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-eighth-nogs</td>
+    <td>sb-items-0-0-eighth-nogs</td>
     <td><code>flex: 0 0 12.50%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-ninth-nogs</td>
+    <td>sb-items-0-0-ninth-nogs</td>
     <td><code>flex: 0 0 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-0-nogs</td>
+    <td>sb-items-0-0-0-nogs</td>
     <td><code>flex: 0 0 0;</code></td>
   </tr>
   <tr>
-    <td>sb-items-auto-nogs</td>
+    <td>sb-items-0-0-auto-nogs</td>
     <td><code>flex: 0 0 auto;</code></td>
   </tr>
 </table>
