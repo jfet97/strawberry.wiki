@@ -645,7 +645,6 @@
 </div>
 ```
 ## Add these modifiers at the end of the previous classes to change flex rule according to screen's width (higher priority than previous ones)
-###  You can also decide to modify the flex rule only in a certain range of width
  <table>
   <thead>
         <tr><th>Modifier</th><th>Meaning</th></tr>
