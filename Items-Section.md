@@ -230,11 +230,12 @@
 
 ## following rules' priority levels if used on the same item:
   1. general rules + modifiers (-l -m -s)
-  2. helpers 
-  3. general rules
+  2. helpers section 1
+  3. helpers section 2
+  4. general rules 
 <br>
 
-# flex-basis rule (priority: 3)
+# flex-basis rule (priority: 4)
 ## Add these classes to change the dimension of an item
  <table>
   <thead>
@@ -357,7 +358,7 @@
 <br><br>
 
 
-# flex-grow rule (priority: 3)
+# flex-grow rule (priority: 4)
 ## Add these classes to change the flex-grow rule of an item
  <table>
   <thead>
@@ -450,7 +451,7 @@
 ### You can change breakpoints -> sass/data/_breakpoints.sass
 <br><br>
 
-# flex-shrink rule (priority: 3)
+# flex-shrink rule (priority: 4)
 ## Add these classes to change the flex-shrink rule of an item
  <table>
   <thead>
@@ -544,7 +545,105 @@
 
 <br><br>
 
-# helpers for frequent cases (priority: 2), you can built your own:
+# helpers section 1 (priority: 2)
+
+ <table>
+  <thead>
+        <tr><th>Class</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>sb-flex-10</td>
+    <td><code>flex: 10 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-9</td>
+    <td><code>flex: 9 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-8</td>
+    <td><code>flex: 8 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-7</td>
+    <td><code>flex: 7 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-6</td>
+    <td>s<code>flex: 6 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-5</td>
+    <td><code>flex: 5 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-4</td>
+    <td><code>flex: 4 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-3</td>
+    <td><code>flex: 3 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-2</td>
+    <td><code>flex: 2 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-1</td>
+    <td><code>flex: 1 1 0</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-initial<br>sb-flex-0-auto<br>sb-flex-0-1-auto</td>
+    <td><code>flex: 0 1 auto</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-auto<br>sb-flex-1-1-auto</td>
+    <td><code>flex: 1 1 auto</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-none<br>sb-flex-0-0-auto</td>
+    <td><code>flex: 1 1 auto</code></td>
+  </tr>
+  
+</table>
+
+
+
+
+## fourth (optional) -> choose the width range
+ <table>
+  <thead>
+        <tr><th>Slice</th><th>Meaning</th></tr>
+  </thead>
+  <tr>
+    <td>-l</td>
+    <td><code>992 <= width;</code></td>
+  </tr>
+  <tr>
+    <td>-m</td>
+    <td><code>600 <= width <= 992;</code></td>
+  </tr>
+  <tr>
+    <td>-s</td>
+    <td><code>width <= 600;</code></td>
+  </tr>
+</table>
+
+## Rules using width modifiers are more important than those without 
+
+**Example:**
+```html
+<!-- This is a flexbox container with a general rule: sb-items-20-nog -->
+<div class="sb-flex-rev-row sb-nowrap sb-items-20-nog"> 
+    <div>only this item will follow the general rule<div>
+    <div class="sb-0-1-30-s sb-0-1-30-m sb-0-1-50-l">from 992px upwards I am bigger<div>
+    <div class="sb-0-1-50-s sb-0-1-50-m sb-0-1-30-l">from 992px upwards I am smaller<div>
+</div>
+```
+### You can change breakpoints -> sass/data/_breakpoints.sass
+
+<br><br>
+
+# helpers section 2 (priority: 3), you can built your own:
 ## first -> add the prefix
  <table>
   <thead>
