@@ -305,12 +305,12 @@
     <td><code>flex-basis: 10%;</code></td>
   </tr>
   <tr>
-    <td>sb-flex-basis-auto</td>
-    <td><code>flex-basis: auto;</code></td>
-  </tr>
-  <tr>
     <td>sb-flex-basis-0</td>
     <td><code>flex-basis: 0;</code></td>
+  </tr>
+  <tr>
+    <td>sb-flex-basis-auto</td>
+    <td><code>flex-basis: auto;</code></td>
   </tr>
 </table>
 
