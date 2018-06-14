@@ -592,6 +592,10 @@
     <td><code>flex: 1 1 0</code></td>
   </tr>
   <tr>
+    <td>sb-flex-0</td>
+    <td><code>flex: 0 1 0</code></td>
+  </tr>
+  <tr>
     <td>sb-flex-initial<br>sb-flex-0-auto<br>sb-flex-0-1-auto</td>
     <td><code>flex: 0 1 auto</code></td>
   </tr>
@@ -603,13 +607,9 @@
     <td>sb-flex-none<br>sb-flex-0-0-auto</td>
     <td><code>flex: 1 1 auto</code></td>
   </tr>
-  
 </table>
 
-
-
-
-## fourth (optional) -> choose the width range
+## (optional) -> choose the width range
  <table>
   <thead>
         <tr><th>Slice</th><th>Meaning</th></tr>
@@ -633,10 +633,10 @@
 **Example:**
 ```html
 <!-- This is a flexbox container with a general rule: sb-items-20-nog -->
-<div class="sb-flex-rev-row sb-nowrap sb-items-20-nog"> 
+<div class="sb-flex-rev-row sb-nowrap"> 
     <div>only this item will follow the general rule<div>
-    <div class="sb-0-1-30-s sb-0-1-30-m sb-0-1-50-l">from 992px upwards I am bigger<div>
-    <div class="sb-0-1-50-s sb-0-1-50-m sb-0-1-30-l">from 992px upwards I am smaller<div>
+    <div class="sb-flex-1"><div>
+    <div class="sb-flex-1 sb-flex-2-l"><div>
 </div>
 ```
 ### You can change breakpoints -> sass/data/_breakpoints.sass
