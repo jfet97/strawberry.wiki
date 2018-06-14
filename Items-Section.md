@@ -569,7 +569,7 @@
   </tr>
   <tr>
     <td>sb-flex-6</td>
-    <td>s<code>flex: 6 1 0</code></td>
+    <td><code>flex: 6 1 0</code></td>
   </tr>
   <tr>
     <td>sb-flex-5</td>
@@ -780,7 +780,7 @@
 <div class="sb-flex-rev-row sb-nowrap sb-items-20-nog"> 
     <div>only this item will follow the general rule<div>
     <div class="sb-0-1-30-s sb-0-1-30-m sb-0-1-50-l">from 992px upwards I am bigger<div>
-    <div class="sb-0-1-50-s sb-0-1-50-m sb-0-1-30-l">from 992px upwards I am smaller<div>
+    <div class="sb-0-1-50 sb-0-1-30-l">from 992px upwards I am smaller<div>
 </div>
 ```
 ### You can change breakpoints -> sass/data/_breakpoints.sass
