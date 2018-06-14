@@ -654,7 +654,7 @@
   </tr> 
 </table>
 
-## fourth -> choose the width range
+## fourth (optional) -> choose the width range
  <table>
   <thead>
         <tr><th>Slice</th><th>Meaning</th></tr>
@@ -672,6 +672,8 @@
     <td><code>width <= 600;</code></td>
   </tr>
 </table>
+
+## Rules using width modifiers are more important than those without 
 
 **Example:**
 ```html
