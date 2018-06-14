@@ -357,7 +357,7 @@
     <td><code>flex: 1 1 10%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-0-nogs</td>
+    <td>sb-items-0</td>
     <td><code>flex: 1 1 0;</code></td>
   </tr>
   <tr>
@@ -448,7 +448,7 @@
     <td><code>flex: 0 1 10%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-0-nogs</td>
+    <td>sb-items-0-nog</td>
     <td><code>flex: 0 1 0;</code></td>
   </tr>
   <tr>
@@ -539,7 +539,7 @@
     <td><code>flex: 1 0 10%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-0-nogs</td>
+    <td>sb-items-0-nos</td>
     <td><code>flex: 1 0 0;</code></td>
   </tr>
   <tr>
