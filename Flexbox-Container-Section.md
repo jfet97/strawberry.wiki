@@ -357,6 +357,11 @@
     <td><code>flex: 1 1 10%;</code></td>
   </tr>
   <tr>
+    <td>sb-items-0-nogs</td>
+    <td><code>flex: 1 1 0;</code></td>
+  </tr>
+  <tr>
+  <tr>
     <td>sb-items-auto</td>
     <td><code>flex: 1 1 auto;</code></td>
   </tr>
@@ -442,6 +447,11 @@
     <td>sb-items-10-nog</td>
     <td><code>flex: 0 1 10%;</code></td>
   </tr>
+  <tr>
+    <td>sb-items-0-nogs</td>
+    <td><code>flex: 0 1 0;</code></td>
+  </tr>
+  <tr>
   <tr>
     <td>sb-items-auto-nog</td>
     <td><code>flex: 0 1 auto;</code></td>
@@ -529,6 +539,11 @@
     <td><code>flex: 1 0 10%;</code></td>
   </tr>
   <tr>
+    <td>sb-items-0-nogs</td>
+    <td><code>flex: 1 0 0;</code></td>
+  </tr>
+  <tr>
+  <tr>
     <td>sb-items-auto-nos</td>
     <td><code>flex: 1 0 auto;</code></td>
   </tr>
@@ -611,8 +626,8 @@
     <td><code>flex: 0 0 11.1111%;</code></td>
   </tr>
   <tr>
-    <td>sb-items-10-nogs</td>
-    <td><code>flex: 0 0 10%;</code></td>
+    <td>sb-items-0-nogs</td>
+    <td><code>flex: 0 0 0;</code></td>
   </tr>
   <tr>
     <td>sb-items-auto-nogs</td>
