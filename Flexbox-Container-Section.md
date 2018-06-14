@@ -662,6 +662,7 @@
     <td><code>width <= 600;</code></td>
   </tr>
 </table>
+
 ```html
 <!-- This is a flexbox container -->
 <div class="sb-flex-rev-row sb-nowrap sb-items-30-nogs sb-items-sixth-nogs-l">
