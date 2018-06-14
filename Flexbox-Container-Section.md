@@ -662,3 +662,17 @@
     <td><code>width <= 600;</code></td>
   </tr>
 </table>
+<!-- This is a flexbox container -->
+<div class="sb-flex-rev-row sb-nowrap sb-items-30-nogs sb-items-sixth-nogs-l">
+    <div>item<div>
+    <div>item<div>
+    <div>item<div>
+</div>
+```
+<!-- This is a flexbox container -->
+<div class="sb-flex-rev-row sb-nowrap sb-items-100-s sb-items-60-m sb-items-third-l">
+    <div>item<div>
+    <div>item<div>
+    <div>item<div>
+</div>
+```
